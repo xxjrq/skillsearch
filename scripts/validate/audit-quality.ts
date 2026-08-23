@@ -9,7 +9,7 @@
  *    - 兼容性证据（每个 Agent 平台的 Skill 数量）
  *    - 数据完整性（GitHub 地址 / Star / 安装说明）
  * 2. 可选写回优化结果（--write）：
- *    - 核验状态按规则重新分级（official / verified / community / pending / unmaintained）
+ *    - 核验状态按规则重新分级（official / metadata-complete / community / pending / unmaintained）
  *    - 许可证清洗为 SPDX 标识符
  *    - 基于本地已采集证据补充 compatible_agents（不联网、不猜测）
  * 3. 生成 data/sources/quality-report.json
@@ -290,9 +290,9 @@ function computeVerificationStatus(skill: Skill, now: Date): string {
     return "official";
   }
 
-  // verified: 有仓库 + Star + 许可证 + 安装说明
+  // metadata-complete: 有仓库 + Star + 许可证 + 安装说明（自动判定，非人工核验）
   if (hasRepo && hasStars && hasLicense && hasInstall) {
-    return "verified";
+    return "metadata-complete";
   }
 
   // community: 有仓库但缺部分信息
@@ -430,13 +430,14 @@ async function main() {
   console.log("═══ 核验状态分布 ═══");
   const STATUS_LABELS: Record<string, string> = {
     official: "官方",
-    verified: "已核验",
+    verified: "已人工核验",
+    "metadata-complete": "元数据完整",
     community: "社区收录",
     pending: "待核验",
     incomplete: "来源不完整",
     unmaintained: "长期未维护",
   };
-  for (const key of ["official", "verified", "community", "pending", "incomplete", "unmaintained"]) {
+  for (const key of ["official", "verified", "metadata-complete", "community", "pending", "incomplete", "unmaintained"]) {
     const before = beforeStatus[key] ?? 0;
     const after = afterStatus[key] ?? 0;
     const delta = after !== before ? ` (原 ${before})` : "";

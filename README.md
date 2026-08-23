@@ -20,26 +20,26 @@
 
 | 分类 | 数量 |
 |------|------|
-| [编程语言与框架](./catalog/categories/languages-frameworks.md) | 442 |
-| [编程开发](./catalog/categories/programming.md) | 404 |
-| [AI、模型与 Agent](./catalog/categories/ai-models-agents.md) | 211 |
+| [编程语言与框架](./catalog/categories/languages-frameworks.md) | 438 |
+| [编程开发](./catalog/categories/programming.md) | 353 |
+| [AI、模型与 Agent](./catalog/categories/ai-models-agents.md) | 209 |
 | [DevOps、云与运维](./catalog/categories/devops-cloud.md) | 141 |
 | [文档与办公](./catalog/categories/documents-office.md) | 82 |
-| [写作与内容创作](./catalog/categories/writing-content.md) | 77 |
-| [测试与质量](./catalog/categories/testing-quality.md) | 72 |
-| [调研与知识管理](./catalog/categories/research-knowledge.md) | 57 |
+| [测试与质量](./catalog/categories/testing-quality.md) | 71 |
+| [写作与内容创作](./catalog/categories/writing-content.md) | 57 |
+| [调研与知识管理](./catalog/categories/research-knowledge.md) | 56 |
 | [自动化与连接器](./catalog/categories/automation-connectors.md) | 51 |
-| [设计与用户体验](./catalog/categories/design-ux.md) | 38 |
-| [数据工程与分析](./catalog/categories/data-engineering.md) | 34 |
+| [设计与用户体验](./catalog/categories/design-ux.md) | 37 |
+| [数据工程与分析](./catalog/categories/data-engineering.md) | 33 |
 | [安全与隐私](./catalog/categories/security-privacy.md) | 25 |
-| [图片、视频与音频](./catalog/categories/media-av.md) | 13 |
-| [个人效率与职业发展](./catalog/categories/personal-productivity.md) | 10 |
-| [商业、销售与客户服务](./catalog/categories/business-sales.md) | 7 |
-| [产品与项目管理](./catalog/categories/product-project.md) | 4 |
-| [教育与学习](./catalog/categories/education-learning.md) | 3 |
-| [行业与专业场景](./catalog/categories/industry-professional.md) | 3 |
-| [营销、增长与运营](./catalog/categories/marketing-growth.md) | 1 |
-| [财务、法律与合规](./catalog/categories/finance-legal.md) | 1 |
+| [产品与项目管理](./catalog/categories/product-project.md) | 18 |
+| [图片、视频与音频](./catalog/categories/media-av.md) | 15 |
+| [营销、增长与运营](./catalog/categories/marketing-growth.md) | 15 |
+| [商业、销售与客户服务](./catalog/categories/business-sales.md) | 15 |
+| [财务、法律与合规](./catalog/categories/finance-legal.md) | 15 |
+| [教育与学习](./catalog/categories/education-learning.md) | 15 |
+| [个人效率与职业发展](./catalog/categories/personal-productivity.md) | 15 |
+| [行业与专业场景](./catalog/categories/industry-professional.md) | 15 |
 
 ---
 
@@ -68,7 +68,7 @@
 ## 数据口径说明
 
 - **收录范围**: 公开可访问的 Agent Skill 定义（SKILL.md 格式）
-- **数据来源**: GitHub 官方仓库、Awesome 列表、社区市场、作者仓库
+- **数据来源**: GitHub 官方仓库、Awesome 列表、社区市场、作者仓库（已采集 8 个来源，竞品/候选发现源 4 个，已登记来源总计 12 个）
 - **Star 口径**: Star/Fork 为**仓库级**数据，非单个 Skill 独立数据；同一仓库多个 Skill 共享同一 Star 数
 - **更新频率**: 每日自动更新 Star 快照，定期重新采集新 Skill
 - **分类方式**: 基于名称、描述和标签的自动分类，部分条目经人工复核
@@ -81,7 +81,8 @@
 | 状态 | 含义 |
 |------|------|
 | ✅ official | 官方发布（Anthropic、MiniMax、HuggingFace 等） |
-| ✓ verified | 已人工核验，来源可信 |
+| ✓ verified | 已人工核验，来源可信（当前版本暂无此状态记录） |
+| 📋 metadata-complete | 元数据完整：有仓库、Star、许可证和安装说明，系统自动判定，未经人工核验 |
 | 👥 community | 社区收录，未逐一核验 |
 | ⏳ pending | 待核验 |
 | ⚠️ incomplete | 信息不完整 |

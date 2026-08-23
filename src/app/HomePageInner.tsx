@@ -26,22 +26,31 @@ const HOME_AGENT_SLUGS = [
   "workbuddy",
 ] as const;
 
+const HOME_PAGE_SIZE = 24;
+
 function filterByTab(tab: (typeof QUICK_TABS)[number]["key"]) {
+  let result: typeof allSkills;
   switch (tab) {
     case "official":
-      return allSkills.filter((s) => s.verification_status === "official");
+      result = allSkills.filter((s) => s.verification_status === "official");
+      break;
     case "trending":
-      return [...allSkills].sort((a, b) =>
+      result = [...allSkills].sort((a, b) =>
         (b.github_updated_at ?? "").localeCompare(a.github_updated_at ?? ""),
       );
+      break;
     case "updated":
-      return [...allSkills].sort((a, b) =>
+      result = [...allSkills].sort((a, b) =>
         (b.github_updated_at ?? "").localeCompare(a.github_updated_at ?? ""),
       );
+      break;
     case "recommended":
     default:
-      return allSkills;
+      result = allSkills;
+      break;
   }
+  // 首页只展示精选前 N 条
+  return result.slice(0, HOME_PAGE_SIZE);
 }
 
 export default function HomePageInner() {

@@ -5,6 +5,7 @@ type BadgeVariant =
   | "category"
   | "official"
   | "verified"
+  | "metadata-complete"
   | "community"
   | "pending"
   | "outline";
@@ -14,6 +15,7 @@ const variantStyles: Record<BadgeVariant, string> = {
   category: "bg-blue-50 text-blue-700",
   official: "bg-blue-600 text-white",
   verified: "bg-green-50 text-green-700",
+  "metadata-complete": "bg-blue-50 text-blue-700",
   community: "bg-gray-100 text-gray-600",
   pending: "bg-amber-50 text-amber-700",
   outline: "border border-border bg-surface text-gray-600",

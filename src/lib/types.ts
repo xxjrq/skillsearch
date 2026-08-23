@@ -20,7 +20,8 @@ export type PrimaryCategorySlug = Skill["primary_category"];
 
 export const VERIFICATION_LABELS: Record<VerificationStatus, string> = {
   official: "官方",
-  verified: "已核验",
+  verified: "已人工核验",
+  "metadata-complete": "元数据完整",
   community: "社区收录",
   pending: "待核验",
   incomplete: "信息不全",

@@ -54,10 +54,11 @@ function matchesFilters(skill: Skill, filters: Filters): boolean {
 const VERIFICATION_RANK: Record<Skill["verification_status"], number> = {
   official: 0,
   verified: 1,
-  community: 2,
-  pending: 3,
-  incomplete: 4,
-  unmaintained: 5,
+  "metadata-complete": 2,
+  community: 3,
+  pending: 4,
+  incomplete: 5,
+  unmaintained: 6,
 };
 
 function sortSkills(skills: Skill[], sort: SortKey): Skill[] {

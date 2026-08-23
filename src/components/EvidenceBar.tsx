@@ -1,4 +1,4 @@
-import { Star, ShieldCheck, Clock, BadgeCheck, CircleHelp, AlertTriangle, Archive } from "lucide-react";
+import { Star, ShieldCheck, ClipboardCheck, Clock, BadgeCheck, CircleHelp, AlertTriangle, Archive } from "lucide-react";
 import type { Skill } from "@/lib/types";
 import { VERIFICATION_LABELS, SOURCE_KIND_LABELS } from "@/lib/types";
 import { formatStars, formatUpdatedAt } from "@/data/mock-skills";
@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 const verificationIcons: Record<Skill["verification_status"], React.ReactNode> = {
   official: <BadgeCheck aria-hidden="true" className="h-3.5 w-3.5 text-brand" />,
   verified: <ShieldCheck aria-hidden="true" className="h-3.5 w-3.5 text-green-600" />,
+  "metadata-complete": <ClipboardCheck aria-hidden="true" className="h-3.5 w-3.5 text-blue-600" />,
   community: <CircleHelp aria-hidden="true" className="h-3.5 w-3.5 text-muted" />,
   pending: <Clock aria-hidden="true" className="h-3.5 w-3.5 text-amber-600" />,
   incomplete: <AlertTriangle aria-hidden="true" className="h-3.5 w-3.5 text-amber-600" />,

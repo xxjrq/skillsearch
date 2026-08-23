@@ -247,9 +247,14 @@ async function main() {
   }
 
   if (under15Categories.length > 0) {
-    console.log(`\n⚠️  以下分类不足 15 个 Skill:`);
+    console.log(`\n❌ 以下分类不足 15 个 Skill（硬门槛）:`);
     for (const { slug, name, count } of under15Categories) {
       console.log(`   - ${name} (${slug}): ${count}`);
+      errors.push({
+        file: "skills.json",
+        field: "primary_category",
+        message: `分类 "${name}" (${slug}) 只有 ${count} 个 Skill，不足最低 15 个`,
+      });
     }
   }
 

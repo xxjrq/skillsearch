@@ -30,6 +30,7 @@
 
 html {
   background: var(--background);
+  overflow-x: hidden;
 }
 
 body {
@@ -38,6 +39,13 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* 防止长列表水合时的布局跳动 */
+.skill-grid-placeholder {
+  min-height: 600px;
+  content-visibility: auto;
 }
 
 /* 键盘焦点可见性（WCAG AA） */

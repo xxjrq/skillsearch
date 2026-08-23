@@ -11,26 +11,26 @@
 
 | 分类 | 数量 | 描述 |
 |------|------|------|
-| [编程语言与框架](./categories/languages-frameworks.md) | 442 | 特定编程语言和框架相关的 Agent Skill |
-| [编程开发](./categories/programming.md) | 404 | 通用编程开发相关的 Agent Skill，涵盖前后端、移动端、桌面端、游戏、嵌入式等开发场景 |
-| [AI、模型与 Agent](./categories/ai-models-agents.md) | 211 | AI 模型、Agent 架构、Prompt 工程和 LLM 应用相关的 Agent Skill |
+| [编程语言与框架](./categories/languages-frameworks.md) | 438 | 特定编程语言和框架相关的 Agent Skill |
+| [编程开发](./categories/programming.md) | 353 | 通用编程开发相关的 Agent Skill，涵盖前后端、移动端、桌面端、游戏、嵌入式等开发场景 |
+| [AI、模型与 Agent](./categories/ai-models-agents.md) | 209 | AI 模型、Agent 架构、Prompt 工程和 LLM 应用相关的 Agent Skill |
 | [DevOps、云与运维](./categories/devops-cloud.md) | 141 | DevOps、云计算、基础设施和运维相关的 Agent Skill |
 | [文档与办公](./categories/documents-office.md) | 82 | 文档处理、办公自动化和格式转换相关的 Agent Skill |
-| [写作与内容创作](./categories/writing-content.md) | 77 | 技术写作、内容创作、翻译和编辑相关的 Agent Skill |
-| [测试与质量](./categories/testing-quality.md) | 72 | 软件测试、代码质量和质量保障相关的 Agent Skill |
-| [调研与知识管理](./categories/research-knowledge.md) | 57 | 信息调研、知识管理和学术研究相关的 Agent Skill |
+| [测试与质量](./categories/testing-quality.md) | 71 | 软件测试、代码质量和质量保障相关的 Agent Skill |
+| [写作与内容创作](./categories/writing-content.md) | 57 | 技术写作、内容创作、翻译和编辑相关的 Agent Skill |
+| [调研与知识管理](./categories/research-knowledge.md) | 56 | 信息调研、知识管理和学术研究相关的 Agent Skill |
 | [自动化与连接器](./categories/automation-connectors.md) | 51 | 工作流自动化、API 集成和平台连接相关的 Agent Skill |
-| [设计与用户体验](./categories/design-ux.md) | 38 | UI/UX 设计、原型和设计系统相关的 Agent Skill |
-| [数据工程与分析](./categories/data-engineering.md) | 34 | 数据采集、处理、分析和可视化相关的 Agent Skill |
+| [设计与用户体验](./categories/design-ux.md) | 37 | UI/UX 设计、原型和设计系统相关的 Agent Skill |
+| [数据工程与分析](./categories/data-engineering.md) | 33 | 数据采集、处理、分析和可视化相关的 Agent Skill |
 | [安全与隐私](./categories/security-privacy.md) | 25 | 应用安全、代码安全、隐私保护和合规相关的 Agent Skill |
-| [图片、视频与音频](./categories/media-av.md) | 13 | 图片生成与编辑、视频制作、音频处理相关的 Agent Skill |
-| [个人效率与职业发展](./categories/personal-productivity.md) | 10 | 个人效率提升、职业发展和日常生活管理相关的 Agent Skill |
-| [商业、销售与客户服务](./categories/business-sales.md) | 7 | 商业分析、销售管理和客户服务相关的 Agent Skill |
-| [产品与项目管理](./categories/product-project.md) | 4 | 产品管理、项目管理和敏捷协作相关的 Agent Skill |
-| [教育与学习](./categories/education-learning.md) | 3 | 教学设计、学习辅助和知识获取相关的 Agent Skill |
-| [行业与专业场景](./categories/industry-professional.md) | 3 | 特定行业和专业领域的 Agent Skill |
-| [营销、增长与运营](./categories/marketing-growth.md) | 1 | 数字营销、增长黑客和用户运营相关的 Agent Skill |
-| [财务、法律与合规](./categories/finance-legal.md) | 1 | 财务分析、法律研究和合规审查相关的 Agent Skill |
+| [产品与项目管理](./categories/product-project.md) | 18 | 产品管理、项目管理和敏捷协作相关的 Agent Skill |
+| [图片、视频与音频](./categories/media-av.md) | 15 | 图片生成与编辑、视频制作、音频处理相关的 Agent Skill |
+| [营销、增长与运营](./categories/marketing-growth.md) | 15 | 数字营销、增长黑客和用户运营相关的 Agent Skill |
+| [商业、销售与客户服务](./categories/business-sales.md) | 15 | 商业分析、销售管理和客户服务相关的 Agent Skill |
+| [财务、法律与合规](./categories/finance-legal.md) | 15 | 财务分析、法律研究和合规审查相关的 Agent Skill |
+| [教育与学习](./categories/education-learning.md) | 15 | 教学设计、学习辅助和知识获取相关的 Agent Skill |
+| [个人效率与职业发展](./categories/personal-productivity.md) | 15 | 个人效率提升、职业发展和日常生活管理相关的 Agent Skill |
+| [行业与专业场景](./categories/industry-professional.md) | 15 | 特定行业和专业领域的 Agent Skill |
 
 ---
 

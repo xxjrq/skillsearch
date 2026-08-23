@@ -47,6 +47,7 @@ export const SOURCE_KINDS = [
 export const VERIFICATION_STATUSES = [
   "official",
   "verified",
+  "metadata-complete",
   "community",
   "pending",
   "incomplete",
@@ -90,6 +91,7 @@ export const skillSchema = z
       .regex(slugPattern, "slug 必须为小写字母、数字和连字符"),
     name: z.string().min(1).max(200),
     summary_zh: z.string().min(1).max(500),
+    summary_zh_quality: z.enum(["needs_review"]).optional(),
     summary_en: z.string().max(500).nullable(),
     primary_category: primaryCategorySchema,
     secondary_categories: z

@@ -50,7 +50,8 @@ See the full [category index](catalog/README.md) for all 20 primary categories w
 | Status | Meaning |
 |--------|---------|
 | ✅ official | Published by the platform vendor (Anthropic, MiniMax, HuggingFace, etc.) |
-| ✓ verified | Manually verified, trusted source |
+| ✓ verified | Manually verified, trusted source (no records in current version) |
+| 📋 metadata-complete | Metadata complete: has repo, stars, license & install info; auto-assigned, not manually verified |
 | 👥 community | Community-sourced, not individually verified |
 | ⏳ pending | Awaiting verification |
 | ⚠️ incomplete | Missing information |

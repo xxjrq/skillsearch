@@ -20,9 +20,11 @@ const RANGE_DAYS: Record<Exclude<RangeKey, "all">, number> = {
   "30d": 30,
 };
 
+const TRENDING_LIMIT = 50;
+
 /**
- * 趋势榜：按最近更新时间排序，支持 7 天 / 30 天 / 全部 筛选。
- * 无仓库数据的 Skill 不参与趋势榜。
+ * 近期更新：按 GitHub 仓库最后更新时间排序，支持 7 天 / 30 天 / 全部 筛选。
+ * 无仓库数据的 Skill 不参与列表。最多展示前 50 条。
  */
 export default function TrendingBrowser({ skills }: { skills: Skill[] }) {
   const [range, setRange] = useState<RangeKey>("30d");
@@ -30,19 +32,22 @@ export default function TrendingBrowser({ skills }: { skills: Skill[] }) {
 
   const filtered = useMemo(() => {
     const withRepo = skills.filter((s) => s.github_updated_at !== null);
+    let sorted: Skill[];
     if (range === "all") {
-      return [...withRepo].sort((a, b) =>
+      sorted = [...withRepo].sort((a, b) =>
         (b.github_updated_at ?? "").localeCompare(a.github_updated_at ?? ""),
       );
+    } else {
+      const days = RANGE_DAYS[range];
+      const cutoff = now - days * 24 * 60 * 60 * 1000;
+      sorted = withRepo
+        .filter((s) => new Date(s.github_updated_at!).getTime() >= cutoff)
+        .sort((a, b) =>
+          (b.github_updated_at ?? "").localeCompare(a.github_updated_at ?? ""),
+        );
     }
-    const days = RANGE_DAYS[range];
-    const cutoff = now - days * 24 * 60 * 60 * 1000;
-    return withRepo
-      .filter((s) => new Date(s.github_updated_at!).getTime() >= cutoff)
-      .sort((a, b) =>
-        (b.github_updated_at ?? "").localeCompare(a.github_updated_at ?? ""),
-      );
-  }, [skills, range]);
+    return sorted.slice(0, TRENDING_LIMIT);
+  }, [skills, range, now]);
 
   return (
     <div>
@@ -77,7 +82,7 @@ export default function TrendingBrowser({ skills }: { skills: Skill[] }) {
       {filtered.length === 0 ? (
         <div className="mt-6">
           <EmptyState
-            title="趋势数据积累中"
+            title="近期更新数据积累中"
             description="当前时间范围内暂无足够活跃的 Skill，请切换时间范围或稍后再来。"
           />
         </div>

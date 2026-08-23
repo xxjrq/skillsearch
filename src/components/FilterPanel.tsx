@@ -44,6 +44,7 @@ const UPDATED_OPTIONS: { value: NonNullable<Filters["updatedWithin"]>; label: st
 const VERIFICATION_OPTIONS: VerificationStatus[] = [
   "official",
   "verified",
+  "metadata-complete",
   "community",
   "pending",
 ];

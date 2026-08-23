@@ -192,6 +192,7 @@
       "enum": [
         "official",
         "verified",
+        "metadata-complete",
         "community",
         "pending",
         "incomplete",

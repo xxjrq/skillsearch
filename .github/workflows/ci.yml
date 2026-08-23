@@ -32,3 +32,6 @@ jobs:
 
       - name: Check dist
         run: npx tsx scripts/validate/check-dist.ts
+
+      - name: Security scan
+        run: node scripts/validate/check-security.mjs

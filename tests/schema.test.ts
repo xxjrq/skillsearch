@@ -237,8 +237,8 @@ describe("枚举常量", () => {
     expect(SOURCE_KINDS).toHaveLength(5);
   });
 
-  it("核验状态恰好 6 个", () => {
-    expect(VERIFICATION_STATUSES).toHaveLength(6);
+  it("核验状态恰好 7 个", () => {
+    expect(VERIFICATION_STATUSES).toHaveLength(7);
   });
 
   it("安装方式恰好 6 个", () => {

@@ -1,27 +1,28 @@
 {
-  "generated_at": "2026-08-23T10:05:25.685Z",
+  "generated_at": "2026-08-23T14:33:25.213Z",
   "total_skills": 1676,
   "write_applied": true,
   "targets": {
     "official_plus_verified_goal": 300,
-    "official_plus_verified_actual": 1330,
-    "goal_met": true
+    "official_plus_verified_actual": 69,
+    "goal_met": false
   },
   "verification_status": {
     "distribution": {
-      "verified": 1261,
+      "metadata-complete": 1261,
       "community": 346,
       "official": 69
     },
     "labels": {
       "official": "官方",
-      "verified": "已核验",
+      "verified": "已人工核验",
+      "metadata-complete": "元数据完整",
       "community": "社区收录",
       "pending": "待核验",
       "incomplete": "来源不完整",
       "unmaintained": "长期未维护"
     },
-    "changed_count": 1238
+    "changed_count": 0
   },
   "license": {
     "distribution": {
@@ -32,7 +33,7 @@
       "AGPL-3.0": 106
     },
     "unknown_count": 366,
-    "normalized_count": 366
+    "normalized_count": 0
   },
   "compatibility": {
     "agent_counts": {
@@ -45,7 +46,7 @@
       "opencode": 7
     },
     "no_agent_info": 0,
-    "updated_count": 727,
+    "updated_count": 0,
     "evidence_source": "local-raw-only"
   },
   "integrity": {
@@ -60,7 +61,7 @@
     {
       "category": "i18n",
       "severity": "info",
-      "count": 1606,
+      "count": 1556,
       "message": "中文摘要为机器辅助翻译",
       "samples": [
         "github:muratcankoylan/Agent-Skills-for-Context-Engineering/SKILL.md",

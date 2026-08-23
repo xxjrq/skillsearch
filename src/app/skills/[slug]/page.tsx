@@ -47,10 +47,11 @@ export async function generateMetadata({
 
 const verificationBadgeVariant: Record<
   string,
-  "official" | "verified" | "pending" | "community"
+  "official" | "verified" | "metadata-complete" | "pending" | "community"
 > = {
   official: "official",
   verified: "verified",
+  "metadata-complete": "metadata-complete",
   pending: "pending",
   incomplete: "pending",
   unmaintained: "community",

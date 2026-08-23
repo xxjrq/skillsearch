@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 const navItems = [
   { href: "/categories/", label: "分类" },
-  { href: "/trending/", label: "趋势" },
+  { href: "/trending/", label: "近期更新" },
   { href: "/skills/", label: "精选" },
   { href: "/submit/", label: "提交" },
 ];
@@ -132,7 +132,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                   href="/trending/"
                   className="text-gray-700 hover:text-brand"
                 >
-                  趋势榜
+                  近期更新
                 </Link>
                 <Link
                   href="/favorites/"

@@ -120,7 +120,8 @@ function agentNames(agents: Agent[], slugs: string[]): string {
 function verificationBadge(status: string): string {
   const map: Record<string, string> = {
     official: "✅ 官方",
-    verified: "✓ 已核验",
+    verified: "✓ 已人工核验",
+    "metadata-complete": "📋 元数据完整",
     community: "👥 社区",
     pending: "⏳ 待核验",
     incomplete: "⚠️ 不完整",
@@ -346,7 +347,7 @@ function generateMainReadme(
 ## 数据口径说明
 
 - **收录范围**: 公开可访问的 Agent Skill 定义（SKILL.md 格式）
-- **数据来源**: GitHub 官方仓库、Awesome 列表、社区市场、作者仓库
+- **数据来源**: GitHub 官方仓库、Awesome 列表、社区市场、作者仓库（已采集 8 个来源，竞品/候选发现源 4 个，已登记来源总计 12 个）
 - **Star 口径**: Star/Fork 为**仓库级**数据，非单个 Skill 独立数据；同一仓库多个 Skill 共享同一 Star 数
 - **更新频率**: 每日自动更新 Star 快照，定期重新采集新 Skill
 - **分类方式**: 基于名称、描述和标签的自动分类，部分条目经人工复核
@@ -359,7 +360,8 @@ function generateMainReadme(
 | 状态 | 含义 |
 |------|------|
 | ✅ official | 官方发布（Anthropic、MiniMax、HuggingFace 等） |
-| ✓ verified | 已人工核验，来源可信 |
+| ✓ verified | 已人工核验，来源可信（当前版本暂无此状态记录） |
+| 📋 metadata-complete | 元数据完整：有仓库、Star、许可证和安装说明，系统自动判定，未经人工核验 |
 | 👥 community | 社区收录，未逐一核验 |
 | ⏳ pending | 待核验 |
 | ⚠️ incomplete | 信息不完整 |

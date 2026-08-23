@@ -11,7 +11,7 @@
 
 ### [browser-automation](https://github.com/openclaw/openclaw)
 
-- **简介**: [译] Use when controlling web pages with the OpenClaw browser tool, especially multi-step flows, login checks, tab management, or recovery from stale refs/timeouts.
+- **简介**: [译] 用于管理、分析 网页、浏览器 的 Skill
 - **兼容 Agent**: OpenClaw
 - **来源**: [GitHub](https://github.com/openclaw/openclaw)
 - **Star**: 387.2k
@@ -21,8 +21,8 @@
 
 ### [feishu-perm](https://github.com/openclaw/openclaw)
 
-- **简介**: [译] |
-- **兼容 Agent**: 通用
+- **简介**: [译] 「feishu perm」（openclaw）提供的 Agent Skill
+- **兼容 Agent**: OpenClaw、通用
 - **来源**: [GitHub](https://github.com/openclaw/openclaw)
 - **Star**: 387.2k
 - **状态**: 👥 社区
@@ -30,7 +30,7 @@
 
 ### [slack](https://github.com/openclaw/openclaw)
 
-- **简介**: [译] Slack messaging workflows through OpenClaw's message tool.
+- **简介**: [译] 用于处理 工作流、消息、协作消息 的 Skill
 - **兼容 Agent**: OpenClaw
 - **来源**: [GitHub](https://github.com/openclaw/openclaw)
 - **Star**: 387.2k
@@ -38,7 +38,7 @@
 
 ### [flake](https://github.com/remotion-dev/remotion)
 
-- **简介**: [译] Track Remotion CI flakes in issue #8375, increment repeated signatures, discover failed PR checks when no PR is given, and rerun flaky GitHub Actions jobs.
+- **简介**: [译] 用于分析、监控 Git、PR、Issue 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/remotion-dev/remotion)
 - **Star**: 57.1k
@@ -46,15 +46,15 @@
 
 ### [setup-api-key](https://github.com/calesthio/OpenMontage)
 
-- **简介**: [译] Guides users through setting up an ElevenLabs API key for ElevenLabs MCP tools. Use when the user needs to configure an ElevenLabs API key, when ElevenLabs tools fail due to missing API key, or when t...
-- **兼容 Agent**: 通用
+- **简介**: [译] 用于配置 API、API 密钥、配置 的 Skill
+- **兼容 Agent**: Cursor、通用
 - **来源**: [GitHub](https://github.com/calesthio/OpenMontage)
 - **Star**: 49.6k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [huggingface-local-models](https://github.com/huggingface/skills)
 
-- **简介**: [译] Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-com...
+- **简介**: [译] 用于检索、对话 文件、模型、服务器 的 Skill
 - **兼容 Agent**: Codex
 - **来源**: [GitHub](https://github.com/huggingface/skills)
 - **Star**: 11.0k
@@ -62,328 +62,328 @@
 
 ### [arm-cortex-expert](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] >
+- **简介**: [译] 「arm cortex expert」（rmyndharis）提供的 Agent Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 - **注意**: 分类置信度低，建议人工复核
 
 ### [binary-analysis-patterns](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Master binary analysis patterns including disassembly, decompilation, control flow analysis, and code pattern recognition. Use when analyzing executables, understanding compiled code, or performing st...
+- **简介**: [译] 用于分析 代码 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [business-analyst](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Master modern business analysis with AI-powered analytics,
+- **简介**: [译] 用于分析 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [c4-code](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Expert C4 Code-level documentation specialist. Analyzes code
+- **简介**: [译] 用于分析、学习 代码 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [c4-component](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Expert C4 Component-level documentation specialist. Synthesizes C4
+- **简介**: [译] 用于学习 组件 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [codebase-cleanup-tech-debt](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software projects. Analyze the codebase to uncover debt, assess its impact, and create acti
+- **简介**: [译] 用于创建、分析 代码、项目 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [conductor-implement](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Execute tasks from a track's implementation plan following TDD workflow
+- **简介**: [译] 用于监控、规划 工作流、任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [conductor-revert](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Git-aware undo by logical work unit (track, phase, or task)
+- **简介**: [译] 用于监控 Git、任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [conductor-setup](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Initialize project with Conductor artifacts (product definition,
+- **简介**: [译] 用于处理 项目 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 - **注意**: 分类置信度低，建议人工复核
 
 ### [conductor-validator](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Validates Conductor project artifacts for completeness,
+- **简介**: [译] 用于分析 项目 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 - **注意**: 分类置信度低，建议人工复核
 
 ### [content-marketer](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Elite content marketing strategist specializing in AI-powered
+- **简介**: [译] 用于处理 营销 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [data-scientist](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Expert data scientist for advanced analytics, machine learning, and
+- **简介**: [译] 用于学习 数据 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [docs-architect](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Creates comprehensive technical documentation from existing
+- **简介**: [译] 用于创建、学习 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [dx-optimizer](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Developer Experience specialist. Improves tooling, setup, and
+- **简介**: [译] 用于优化、配置 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [elixir-pro](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Write idiomatic Elixir code with OTP patterns, supervision trees,
+- **简介**: [译] 用于创建 代码 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [error-detective](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Search logs and codebases for error patterns, stack traces, and
+- **简介**: [译] 用于检索 问题、日志 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [full-stack-orchestration-full-stack-feature](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Use when working with full stack orchestration full stack feature
+- **简介**: [译] 用于自动化 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 - **注意**: 分类置信度低，建议人工复核
 
 ### [haskell-pro](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Expert Haskell engineer specializing in advanced type systems, pure
+- **简介**: Expert Haskell engineer specializing in advanced type systems, pure
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [market-sizing-analysis](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] This skill should be used when the user asks to "calculate TAM",
+- **简介**: [译] 用于处理 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [minecraft-bukkit-pro](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Master Minecraft server plugin development with Bukkit, Spigot, and
+- **简介**: [译] 用于处理 服务器、插件 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [ml-engineer](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Build production ML systems with PyTorch 2.x, TensorFlow, and
+- **简介**: [译] 用于创建 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [payment-integration](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Integrate Stripe, PayPal, and payment processors. Handles checkout
+- **简介**: [译] 用于分析、集成 支付 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 - **注意**: 分类置信度低，建议人工复核
 
 ### [php-pro](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Write idiomatic PHP code with generators, iterators, SPL data
+- **简介**: [译] 用于创建 代码、数据 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [reference-builder](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Creates exhaustive technical references and API documentation.
+- **简介**: [译] 用于创建、学习 API、引用 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [saga-orchestration](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Implement saga patterns for distributed transactions and cross-aggregate workflows. Use when coordinating multi-step business processes, handling compensating transactions, or managing long-running wo...
+- **简介**: [译] 用于管理 工作流 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [scala-pro](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Master enterprise-grade Scala development with functional
+- **简介**: Master enterprise-grade Scala development with functional
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 - **注意**: 分类置信度低，建议人工复核
 
 ### [seo-authority-builder](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Analyzes content for E-E-A-T signals and suggests improvements to
+- **简介**: [译] 用于优化、分析 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [seo-content-auditor](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Analyzes provided content for quality, E-E-A-T signals, and SEO
+- **简介**: [译] 用于分析 SEO 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [seo-content-planner](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Creates comprehensive content outlines and topic clusters for SEO.
+- **简介**: [译] 用于创建 SEO 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [seo-content-refresher](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Identifies outdated elements in provided content and suggests
+- **简介**: [译] 用于检测 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [seo-structure-architect](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Analyzes and optimizes content structure including header
+- **简介**: [译] 用于优化、分析 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [startup-analyst](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Expert startup business analyst specializing in market sizing,
+- **简介**: [译] 用于分析 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 - **注意**: 分类置信度低，建议人工复核
 
 ### [team-composition-analysis](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] This skill should be used when the user asks to "plan team
+- **简介**: [译] 用于规划 相关任务 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [tutorial-engineer](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Creates step-by-step tutorials and educational content from code.
+- **简介**: [译] 用于创建、学习 代码 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [workflow-orchestration-patterns](https://github.com/rmyndharis/antigravity-skills)
 
-- **简介**: [译] Design durable workflows with Temporal for distributed systems. Covers workflow vs activity separation, saga patterns, state management, and determinism constraints. Use when building long-running pro...
+- **简介**: [译] 用于创建、管理 工作流、设计稿 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/rmyndharis/antigravity-skills)
 - **Star**: 1.4k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [kayak](https://github.com/imoonkey/openweb)
 
-- **简介**: [译] # Kayak  ## Overview Travel meta-search engine — flights, hotels across 100+ providers.  ## Workflows  ### Search for flights 1. `searchFlights(origin, destination, departureDate, returnDate)` → resul...
+- **简介**: [译] 用于检索 工作流 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/imoonkey/openweb)
 - **Star**: 53
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [redfin](https://github.com/imoonkey/openweb)
 
-- **简介**: [译] # Redfin  ## Overview Real estate marketplace — search homes for sale, view property details, and check housing market data.  ## Workflows  ### Search and explore properties 1. `searchHomes(regionId, ...
+- **简介**: [译] 用于分析、检索 工作流、数据 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/imoonkey/openweb)
 - **Star**: 53
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [telegram](https://github.com/imoonkey/openweb)
 
-- **简介**: [译] # Telegram  ## Overview Telegram — messaging platform. L3 adapter reads via webpack `getGlobal()`, writes via `callApi()` to GramJS Web Worker. Zero DOM manipulation.  ## Workflows  ### Read messages ...
+- **简介**: [译] 用于创建 工作流、消息 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/imoonkey/openweb)
 - **Star**: 53
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [whatsapp](https://github.com/imoonkey/openweb)
 
-- **简介**: [译] # WhatsApp Web  ## Overview Messaging platform — L3 adapter accessing Meta's internal module system via `require('WAWeb*')`.  ## Workflows  ### List and read conversations 1. `getChats` → pick chat → ...
+- **简介**: [译] 用于对话 工作流 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/imoonkey/openweb)
 - **Star**: 53
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ## 消息平台 (Messaging Platforms)
 
 ### [discord](https://github.com/openclaw/openclaw)
 
-- **简介**: [译] Discord messaging workflows through OpenClaw's message tool.
+- **简介**: [译] 用于处理 工作流、消息、协作消息 的 Skill
 - **兼容 Agent**: OpenClaw
 - **来源**: [GitHub](https://github.com/openclaw/openclaw)
 - **Star**: 387.2k
@@ -391,7 +391,7 @@
 
 ### [openclaw-live-updater](https://github.com/openclaw/openclaw)
 
-- **简介**: [译] Maintain the canonical live OpenClaw main checkout, managed Gateway, local macOS app, exact-head main CI, and recurring full release validation. Use for fast-forward update heartbeats, post-update run...
+- **简介**: [译] 用于管理、优化 CI/CD、文章、版本发布 的 Skill
 - **兼容 Agent**: Codex、OpenClaw
 - **来源**: [GitHub](https://github.com/openclaw/openclaw)
 - **Star**: 387.2k
@@ -399,7 +399,7 @@
 
 ### [imsg](https://github.com/openclaw/openclaw)
 
-- **简介**: [译] Use the imsg CLI from OpenClaw agents for iMessage/SMS DMs, groups, replies, reactions, polls, watching, and private-API actions.
+- **简介**: [译] 用于监控 API、Agent、命令行 的 Skill
 - **兼容 Agent**: OpenClaw
 - **来源**: [GitHub](https://github.com/openclaw/openclaw)
 - **Star**: 387.2k
@@ -407,7 +407,7 @@
 
 ### [slack](https://github.com/openclaw/openclaw)
 
-- **简介**: [译] Slack messaging workflows through OpenClaw's message tool.
+- **简介**: [译] 用于处理 工作流、消息、协作消息 的 Skill
 - **兼容 Agent**: OpenClaw
 - **来源**: [GitHub](https://github.com/openclaw/openclaw)
 - **Star**: 387.2k
@@ -415,41 +415,41 @@
 
 ### [taskflow-inbox-triage](https://github.com/openclaw/openclaw)
 
-- **简介**: [译] Example TaskFlow pattern for inbox triage, intent routing, waiting on replies, and later summaries.
-- **兼容 Agent**: 通用
+- **简介**: Example TaskFlow pattern for inbox triage, intent routing, waiting on replies, and later summaries.
+- **兼容 Agent**: OpenClaw、通用
 - **来源**: [GitHub](https://github.com/openclaw/openclaw)
 - **Star**: 387.2k
 - **状态**: 👥 社区
 
 ### [customize](https://github.com/nanocoai/nanoclaw)
 
-- **简介**: [译] Add new capabilities or modify NanoClaw behavior. Use when user wants to add channels (Telegram, Slack, email input), change triggers, add integrations, modify the router, or make any other customizat...
-- **兼容 Agent**: 通用
+- **简介**: [译] 用于创建、优化 消息、协作消息 的 Skill
+- **兼容 Agent**: Claude Code、OpenClaw、通用
 - **来源**: [GitHub](https://github.com/nanocoai/nanoclaw)
 - **Star**: 30.6k
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [discord](https://github.com/imoonkey/openweb)
 
-- **简介**: [译] # Discord  ## Overview Real-time messaging platform. Archetype: Messaging.  ## Workflows  ### Browse server messages 1. `listGuilds` → pick guild → `guildId` 2. `listGuildChannels(guildId)` → pick cha...
+- **简介**: [译] 用于浏览 工作流、服务器、消息 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/imoonkey/openweb)
 - **Star**: 53
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [telegram](https://github.com/imoonkey/openweb)
 
-- **简介**: [译] # Telegram  ## Overview Telegram — messaging platform. L3 adapter reads via webpack `getGlobal()`, writes via `callApi()` to GramJS Web Worker. Zero DOM manipulation.  ## Workflows  ### Read messages ...
+- **简介**: [译] 用于创建 工作流、消息 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/imoonkey/openweb)
 - **Star**: 53
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
 ### [whatsapp](https://github.com/imoonkey/openweb)
 
-- **简介**: [译] # WhatsApp Web  ## Overview Messaging platform — L3 adapter accessing Meta's internal module system via `require('WAWeb*')`.  ## Workflows  ### List and read conversations 1. `getChats` → pick chat → ...
+- **简介**: [译] 用于对话 工作流 的 Skill
 - **兼容 Agent**: 通用
 - **来源**: [GitHub](https://github.com/imoonkey/openweb)
 - **Star**: 53
-- **状态**: 👥 社区
+- **状态**: 📋 元数据完整
 
