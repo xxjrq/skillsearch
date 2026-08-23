@@ -1,0 +1,9 @@
+{
+  "input": 2520,
+  "after_level1": 1945,
+  "after_level2": 1682,
+  "after_level3": 1677,
+  "total_removed": 843,
+  "dedup_rate": "33.5%",
+  "multi_source": 96
+}

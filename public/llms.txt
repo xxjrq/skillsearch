@@ -1,0 +1,36 @@
+# SkillSearch
+
+> 中文优先的 Agent Skill 导航站 —— 找到可信、热门、适合你的 Agent Skill
+
+## 网站
+
+- 首页: https://xxjrq.github.io/skillsearch/
+- 全部 Skill: https://xxjrq.github.io/skillsearch/skills/
+- 分类浏览: https://xxjrq.github.io/skillsearch/categories/
+- 趋势榜: https://xxjrq.github.io/skillsearch/trending/
+- 提交 Skill: https://xxjrq.github.io/skillsearch/submit/
+- 关于: https://xxjrq.github.io/skillsearch/about/
+
+## 主要页面说明
+
+- 首页：搜索入口 + 推荐/趋势/官方/最近更新四个快捷分区 + 20 个一级分类入口
+- /skills/：全部 Skill 列表，支持搜索、筛选、排序
+- /skills/<slug>/：Skill 详情页，含证据条、来源信息、仓库数据、安装方法、相关推荐
+- /categories/：20 个一级分类网格
+- /categories/<slug>/：分类详情页，含二级分类导航和该分类下的 Skill 列表
+- /agents/<slug>/：Agent 平台页，展示兼容该平台的所有 Skill
+- /trending/：趋势榜，按最近更新时间排序，支持 7 天/30 天/全部筛选
+- /submit/：提交 Skill 的 4 步流程与数据格式说明
+- /about/：数据口径、Star 统计口径、核验方法、数据来源与免责声明
+
+## 数据格式
+
+Skill 数据使用 JSON 格式，遵循 schemas/skill.schema.json 定义的 JSON Schema。
+关键字段：id、slug、name、summary_zh、primary_category、secondary_categories、
+tags、compatible_agents、source_kind、source_url、repository_url、license、
+github_stars、github_forks、github_updated_at、verification_status、install_methods。
+
+## 许可证
+
+- 代码: MIT (LICENSE)
+- 内容: CC BY 4.0 (LICENSE-CONTENT)

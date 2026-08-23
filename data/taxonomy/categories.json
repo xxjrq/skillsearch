@@ -1,0 +1,414 @@
+[
+  {
+    "slug": "programming",
+    "name_zh": "编程开发",
+    "name_en": "Programming",
+    "icon": "code",
+    "description": "通用编程开发相关的 Agent Skill，涵盖前后端、移动端、桌面端、游戏、嵌入式等开发场景",
+    "children": [
+      { "slug": "frontend", "name_zh": "前端开发", "name_en": "Frontend" },
+      { "slug": "backend", "name_zh": "后端开发", "name_en": "Backend" },
+      { "slug": "fullstack", "name_zh": "全栈开发", "name_en": "Full Stack" },
+      { "slug": "mobile-dev", "name_zh": "移动端开发", "name_en": "Mobile Development" },
+      { "slug": "desktop-dev", "name_zh": "桌面端开发", "name_en": "Desktop Development" },
+      { "slug": "game-dev", "name_zh": "游戏开发", "name_en": "Game Development" },
+      { "slug": "embedded", "name_zh": "嵌入式开发", "name_en": "Embedded" },
+      { "slug": "browser-extension", "name_zh": "浏览器扩展", "name_en": "Browser Extension" },
+      { "slug": "api-dev", "name_zh": "API 开发", "name_en": "API Development" },
+      { "slug": "cli-tools", "name_zh": "CLI 工具", "name_en": "CLI Tools" },
+      { "slug": "code-generation", "name_zh": "代码生成", "name_en": "Code Generation" },
+      { "slug": "debugging", "name_zh": "调试", "name_en": "Debugging" },
+      { "slug": "refactoring", "name_zh": "重构", "name_en": "Refactoring" },
+      { "slug": "code-review", "name_zh": "代码审查", "name_en": "Code Review" },
+      { "slug": "performance-optimization", "name_zh": "性能优化", "name_en": "Performance Optimization" }
+    ]
+  },
+  {
+    "slug": "languages-frameworks",
+    "name_zh": "编程语言与框架",
+    "name_en": "Languages & Frameworks",
+    "icon": "layers",
+    "description": "特定编程语言和框架相关的 Agent Skill",
+    "children": [
+      { "slug": "javascript-typescript", "name_zh": "JavaScript/TypeScript", "name_en": "JavaScript/TypeScript" },
+      { "slug": "python", "name_zh": "Python", "name_en": "Python" },
+      { "slug": "java-kotlin", "name_zh": "Java/Kotlin", "name_en": "Java/Kotlin" },
+      { "slug": "go", "name_zh": "Go", "name_en": "Go" },
+      { "slug": "rust", "name_zh": "Rust", "name_en": "Rust" },
+      { "slug": "c-cpp", "name_zh": "C/C++", "name_en": "C/C++" },
+      { "slug": "csharp-dotnet", "name_zh": "C#/.NET", "name_en": "C#/.NET" },
+      { "slug": "swift", "name_zh": "Swift", "name_en": "Swift" },
+      { "slug": "php", "name_zh": "PHP", "name_en": "PHP" },
+      { "slug": "ruby", "name_zh": "Ruby", "name_en": "Ruby" },
+      { "slug": "shell", "name_zh": "Shell", "name_en": "Shell" },
+      { "slug": "sql", "name_zh": "SQL", "name_en": "SQL" },
+      { "slug": "react", "name_zh": "React", "name_en": "React" },
+      { "slug": "vue", "name_zh": "Vue", "name_en": "Vue" },
+      { "slug": "angular", "name_zh": "Angular", "name_en": "Angular" },
+      { "slug": "nextjs", "name_zh": "Next.js", "name_en": "Next.js" },
+      { "slug": "nodejs", "name_zh": "Node.js", "name_en": "Node.js" }
+    ]
+  },
+  {
+    "slug": "testing-quality",
+    "name_zh": "测试与质量",
+    "name_en": "Testing & Quality",
+    "icon": "shield-check",
+    "description": "软件测试、代码质量和质量保障相关的 Agent Skill",
+    "children": [
+      { "slug": "unit-testing", "name_zh": "单元测试", "name_en": "Unit Testing" },
+      { "slug": "integration-testing", "name_zh": "集成测试", "name_en": "Integration Testing" },
+      { "slug": "e2e-testing", "name_zh": "端到端测试", "name_en": "E2E Testing" },
+      { "slug": "browser-testing", "name_zh": "浏览器测试", "name_en": "Browser Testing" },
+      { "slug": "mobile-testing", "name_zh": "移动测试", "name_en": "Mobile Testing" },
+      { "slug": "performance-testing", "name_zh": "性能测试", "name_en": "Performance Testing" },
+      { "slug": "accessibility-testing", "name_zh": "可访问性测试", "name_en": "Accessibility Testing" },
+      { "slug": "test-data", "name_zh": "测试数据", "name_en": "Test Data" },
+      { "slug": "static-analysis", "name_zh": "静态分析", "name_en": "Static Analysis" },
+      { "slug": "quality-gates", "name_zh": "质量门禁", "name_en": "Quality Gates" }
+    ]
+  },
+  {
+    "slug": "devops-cloud",
+    "name_zh": "DevOps、云与运维",
+    "name_en": "DevOps, Cloud & Ops",
+    "icon": "server",
+    "description": "DevOps、云计算、基础设施和运维相关的 Agent Skill",
+    "children": [
+      { "slug": "ci-cd", "name_zh": "CI/CD", "name_en": "CI/CD" },
+      { "slug": "docker", "name_zh": "Docker", "name_en": "Docker" },
+      { "slug": "kubernetes", "name_zh": "Kubernetes", "name_en": "Kubernetes" },
+      { "slug": "iac", "name_zh": "基础设施即代码", "name_en": "Infrastructure as Code" },
+      { "slug": "cloud-platforms", "name_zh": "云平台", "name_en": "Cloud Platforms" },
+      { "slug": "serverless", "name_zh": "Serverless", "name_en": "Serverless" },
+      { "slug": "deployment", "name_zh": "部署", "name_en": "Deployment" },
+      { "slug": "monitoring", "name_zh": "监控", "name_en": "Monitoring" },
+      { "slug": "logging", "name_zh": "日志", "name_en": "Logging" },
+      { "slug": "alerting", "name_zh": "告警", "name_en": "Alerting" },
+      { "slug": "troubleshooting", "name_zh": "故障排查", "name_en": "Troubleshooting" },
+      { "slug": "cost-optimization", "name_zh": "成本优化", "name_en": "Cost Optimization" }
+    ]
+  },
+  {
+    "slug": "ai-models-agents",
+    "name_zh": "AI、模型与 Agent",
+    "name_en": "AI, Models & Agents",
+    "icon": "brain",
+    "description": "AI 模型、Agent 架构、Prompt 工程和 LLM 应用相关的 Agent Skill",
+    "children": [
+      { "slug": "agent-architecture", "name_zh": "Agent 架构", "name_en": "Agent Architecture" },
+      { "slug": "prompt-engineering", "name_zh": "Prompt 工程", "name_en": "Prompt Engineering" },
+      { "slug": "context-engineering", "name_zh": "上下文工程", "name_en": "Context Engineering" },
+      { "slug": "rag", "name_zh": "RAG", "name_en": "RAG" },
+      { "slug": "model-invocation", "name_zh": "模型调用", "name_en": "Model Invocation" },
+      { "slug": "model-evaluation", "name_zh": "模型评测", "name_en": "Model Evaluation" },
+      { "slug": "fine-tuning", "name_zh": "微调", "name_en": "Fine-tuning" },
+      { "slug": "inference-optimization", "name_zh": "推理优化", "name_en": "Inference Optimization" },
+      { "slug": "computer-vision", "name_zh": "计算机视觉", "name_en": "Computer Vision" },
+      { "slug": "speech-audio-ai", "name_zh": "语音", "name_en": "Speech & Audio AI" },
+      { "slug": "mcp", "name_zh": "MCP", "name_en": "MCP" },
+      { "slug": "memory", "name_zh": "记忆", "name_en": "Memory" },
+      { "slug": "multi-agent", "name_zh": "多 Agent", "name_en": "Multi-Agent" }
+    ]
+  },
+  {
+    "slug": "data-engineering",
+    "name_zh": "数据工程与分析",
+    "name_en": "Data Engineering & Analytics",
+    "icon": "database",
+    "description": "数据采集、处理、分析和可视化相关的 Agent Skill",
+    "children": [
+      { "slug": "data-collection", "name_zh": "数据采集", "name_en": "Data Collection" },
+      { "slug": "data-cleaning", "name_zh": "数据清洗", "name_en": "Data Cleaning" },
+      { "slug": "etl", "name_zh": "ETL", "name_en": "ETL" },
+      { "slug": "databases", "name_zh": "数据库", "name_en": "Databases" },
+      { "slug": "data-warehouse", "name_zh": "数据仓库", "name_en": "Data Warehouse" },
+      { "slug": "sql-analysis", "name_zh": "SQL 分析", "name_en": "SQL Analysis" },
+      { "slug": "statistical-analysis", "name_zh": "统计分析", "name_en": "Statistical Analysis" },
+      { "slug": "data-visualization", "name_zh": "可视化", "name_en": "Data Visualization" },
+      { "slug": "bi", "name_zh": "BI", "name_en": "BI" },
+      { "slug": "experiment-analysis", "name_zh": "实验分析", "name_en": "Experiment Analysis" },
+      { "slug": "data-quality", "name_zh": "数据质量", "name_en": "Data Quality" }
+    ]
+  },
+  {
+    "slug": "security-privacy",
+    "name_zh": "安全与隐私",
+    "name_en": "Security & Privacy",
+    "icon": "lock",
+    "description": "应用安全、代码安全、隐私保护和合规相关的 Agent Skill",
+    "children": [
+      { "slug": "app-security", "name_zh": "应用安全", "name_en": "Application Security" },
+      { "slug": "code-security", "name_zh": "代码安全", "name_en": "Code Security" },
+      { "slug": "dependency-audit", "name_zh": "依赖审计", "name_en": "Dependency Audit" },
+      { "slug": "secret-detection", "name_zh": "密钥检查", "name_en": "Secret Detection" },
+      { "slug": "cloud-security", "name_zh": "云安全", "name_en": "Cloud Security" },
+      { "slug": "privacy", "name_zh": "隐私", "name_en": "Privacy" },
+      { "slug": "threat-modeling", "name_zh": "威胁建模", "name_en": "Threat Modeling" },
+      { "slug": "vulnerability-analysis", "name_zh": "漏洞分析", "name_en": "Vulnerability Analysis" },
+      { "slug": "incident-response", "name_zh": "事件响应", "name_en": "Incident Response" },
+      { "slug": "compliance-check", "name_zh": "合规检查", "name_en": "Compliance Check" }
+    ]
+  },
+  {
+    "slug": "research-knowledge",
+    "name_zh": "调研与知识管理",
+    "name_en": "Research & Knowledge",
+    "icon": "search",
+    "description": "信息调研、知识管理和学术研究相关的 Agent Skill",
+    "children": [
+      { "slug": "web-research", "name_zh": "网页研究", "name_en": "Web Research" },
+      { "slug": "academic-research", "name_zh": "学术研究", "name_en": "Academic Research" },
+      { "slug": "fact-checking", "name_zh": "事实核验", "name_en": "Fact Checking" },
+      { "slug": "competitive-analysis", "name_zh": "竞品分析", "name_en": "Competitive Analysis" },
+      { "slug": "literature-review", "name_zh": "文献综述", "name_en": "Literature Review" },
+      { "slug": "knowledge-base", "name_zh": "知识库", "name_en": "Knowledge Base" },
+      { "slug": "note-taking", "name_zh": "笔记", "name_en": "Note Taking" },
+      { "slug": "information-extraction", "name_zh": "信息抽取", "name_en": "Information Extraction" },
+      { "slug": "summarization", "name_zh": "总结", "name_en": "Summarization" },
+      { "slug": "citation-management", "name_zh": "引用管理", "name_en": "Citation Management" }
+    ]
+  },
+  {
+    "slug": "documents-office",
+    "name_zh": "文档与办公",
+    "name_en": "Documents & Office",
+    "icon": "file-text",
+    "description": "文档处理、办公自动化和格式转换相关的 Agent Skill",
+    "children": [
+      { "slug": "word-docs", "name_zh": "Word 文档", "name_en": "Word Documents" },
+      { "slug": "pdf", "name_zh": "PDF", "name_en": "PDF" },
+      { "slug": "excel-spreadsheets", "name_zh": "Excel/表格", "name_en": "Excel/Spreadsheets" },
+      { "slug": "ppt-slides", "name_zh": "PPT/演示", "name_en": "PPT/Slides" },
+      { "slug": "email", "name_zh": "邮件", "name_en": "Email" },
+      { "slug": "meetings", "name_zh": "会议", "name_en": "Meetings" },
+      { "slug": "calendar", "name_zh": "日历", "name_en": "Calendar" },
+      { "slug": "ocr", "name_zh": "OCR", "name_en": "OCR" },
+      { "slug": "contract-docs", "name_zh": "合同文档", "name_en": "Contract Documents" },
+      { "slug": "reports", "name_zh": "报告", "name_en": "Reports" },
+      { "slug": "format-conversion", "name_zh": "模板与格式转换", "name_en": "Templates & Format Conversion" }
+    ]
+  },
+  {
+    "slug": "product-project",
+    "name_zh": "产品与项目管理",
+    "name_en": "Product & Project Management",
+    "icon": "kanban",
+    "description": "产品管理、项目管理和敏捷协作相关的 Agent Skill",
+    "children": [
+      { "slug": "requirements-analysis", "name_zh": "需求分析", "name_en": "Requirements Analysis" },
+      { "slug": "prd", "name_zh": "PRD", "name_en": "PRD" },
+      { "slug": "user-stories", "name_zh": "用户故事", "name_en": "User Stories" },
+      { "slug": "roadmap", "name_zh": "路线图", "name_en": "Roadmap" },
+      { "slug": "task-breakdown", "name_zh": "任务拆分", "name_en": "Task Breakdown" },
+      { "slug": "agile", "name_zh": "敏捷", "name_en": "Agile" },
+      { "slug": "project-planning", "name_zh": "项目计划", "name_en": "Project Planning" },
+      { "slug": "risk-management", "name_zh": "风险管理", "name_en": "Risk Management" },
+      { "slug": "retrospective", "name_zh": "复盘", "name_en": "Retrospective" },
+      { "slug": "product-analysis", "name_zh": "产品分析", "name_en": "Product Analysis" },
+      { "slug": "user-research", "name_zh": "用户研究", "name_en": "User Research" }
+    ]
+  },
+  {
+    "slug": "design-ux",
+    "name_zh": "设计与用户体验",
+    "name_en": "Design & UX",
+    "icon": "palette",
+    "description": "UI/UX 设计、原型和设计系统相关的 Agent Skill",
+    "children": [
+      { "slug": "ui-design", "name_zh": "UI 设计", "name_en": "UI Design" },
+      { "slug": "ux-design", "name_zh": "UX 设计", "name_en": "UX Design" },
+      { "slug": "figma", "name_zh": "Figma", "name_en": "Figma" },
+      { "slug": "design-system", "name_zh": "设计系统", "name_en": "Design System" },
+      { "slug": "prototyping", "name_zh": "原型", "name_en": "Prototyping" },
+      { "slug": "interaction-design", "name_zh": "交互设计", "name_en": "Interaction Design" },
+      { "slug": "visual-design", "name_zh": "视觉设计", "name_en": "Visual Design" },
+      { "slug": "branding", "name_zh": "品牌", "name_en": "Branding" },
+      { "slug": "icons", "name_zh": "图标", "name_en": "Icons" },
+      { "slug": "web-design", "name_zh": "网页设计", "name_en": "Web Design" },
+      { "slug": "mobile-design", "name_zh": "移动设计", "name_en": "Mobile Design" },
+      { "slug": "accessibility-design", "name_zh": "可访问性设计", "name_en": "Accessibility Design" }
+    ]
+  },
+  {
+    "slug": "media-av",
+    "name_zh": "图片、视频与音频",
+    "name_en": "Image, Video & Audio",
+    "icon": "image",
+    "description": "图片生成与编辑、视频制作、音频处理相关的 Agent Skill",
+    "children": [
+      { "slug": "image-generation", "name_zh": "图片生成", "name_en": "Image Generation" },
+      { "slug": "image-editing", "name_zh": "图片编辑", "name_en": "Image Editing" },
+      { "slug": "video-generation", "name_zh": "视频生成", "name_en": "Video Generation" },
+      { "slug": "video-editing", "name_zh": "视频剪辑", "name_en": "Video Editing" },
+      { "slug": "animation", "name_zh": "动画", "name_en": "Animation" },
+      { "slug": "subtitles", "name_zh": "字幕", "name_en": "Subtitles" },
+      { "slug": "transcription", "name_zh": "转写", "name_en": "Transcription" },
+      { "slug": "tts", "name_zh": "TTS", "name_en": "TTS" },
+      { "slug": "audio-processing", "name_zh": "音频处理", "name_en": "Audio Processing" },
+      { "slug": "music", "name_zh": "音乐", "name_en": "Music" },
+      { "slug": "podcast", "name_zh": "播客", "name_en": "Podcast" },
+      { "slug": "media-conversion", "name_zh": "媒体转换", "name_en": "Media Conversion" }
+    ]
+  },
+  {
+    "slug": "writing-content",
+    "name_zh": "写作与内容创作",
+    "name_en": "Writing & Content",
+    "icon": "pen-tool",
+    "description": "技术写作、内容创作、翻译和编辑相关的 Agent Skill",
+    "children": [
+      { "slug": "technical-writing", "name_zh": "技术写作", "name_en": "Technical Writing" },
+      { "slug": "blogging", "name_zh": "博客", "name_en": "Blogging" },
+      { "slug": "press-release", "name_zh": "新闻稿", "name_en": "Press Release" },
+      { "slug": "scriptwriting", "name_zh": "脚本", "name_en": "Scriptwriting" },
+      { "slug": "fiction", "name_zh": "小说", "name_en": "Fiction" },
+      { "slug": "copywriting", "name_zh": "文案", "name_en": "Copywriting" },
+      { "slug": "editing-proofreading", "name_zh": "编辑润色", "name_en": "Editing & Proofreading" },
+      { "slug": "translation", "name_zh": "翻译", "name_en": "Translation" },
+      { "slug": "localization", "name_zh": "本地化", "name_en": "Localization" },
+      { "slug": "social-content", "name_zh": "社交内容", "name_en": "Social Content" },
+      { "slug": "seo-content", "name_zh": "SEO 内容", "name_en": "SEO Content" }
+    ]
+  },
+  {
+    "slug": "marketing-growth",
+    "name_zh": "营销、增长与运营",
+    "name_en": "Marketing, Growth & Ops",
+    "icon": "trending-up",
+    "description": "数字营销、增长黑客和用户运营相关的 Agent Skill",
+    "children": [
+      { "slug": "seo", "name_zh": "SEO", "name_en": "SEO" },
+      { "slug": "aso", "name_zh": "ASO", "name_en": "ASO" },
+      { "slug": "social-media", "name_zh": "社交媒体", "name_en": "Social Media" },
+      { "slug": "content-marketing", "name_zh": "内容营销", "name_en": "Content Marketing" },
+      { "slug": "email-marketing", "name_zh": "邮件营销", "name_en": "Email Marketing" },
+      { "slug": "advertising", "name_zh": "广告", "name_en": "Advertising" },
+      { "slug": "growth-experiments", "name_zh": "增长实验", "name_en": "Growth Experiments" },
+      { "slug": "user-operations", "name_zh": "用户运营", "name_en": "User Operations" },
+      { "slug": "community-operations", "name_zh": "社区运营", "name_en": "Community Operations" },
+      { "slug": "brand-communication", "name_zh": "品牌传播", "name_en": "Brand Communication" },
+      { "slug": "data-attribution", "name_zh": "数据归因", "name_en": "Data Attribution" }
+    ]
+  },
+  {
+    "slug": "business-sales",
+    "name_zh": "商业、销售与客户服务",
+    "name_en": "Business, Sales & CS",
+    "icon": "briefcase",
+    "description": "商业分析、销售管理和客户服务相关的 Agent Skill",
+    "children": [
+      { "slug": "business-analysis", "name_zh": "商业分析", "name_en": "Business Analysis" },
+      { "slug": "strategy", "name_zh": "战略", "name_en": "Strategy" },
+      { "slug": "market-research", "name_zh": "市场研究", "name_en": "Market Research" },
+      { "slug": "sales", "name_zh": "销售", "name_en": "Sales" },
+      { "slug": "crm", "name_zh": "CRM", "name_en": "CRM" },
+      { "slug": "pre-sales", "name_zh": "售前", "name_en": "Pre-sales" },
+      { "slug": "customer-support", "name_zh": "客户支持", "name_en": "Customer Support" },
+      { "slug": "customer-service", "name_zh": "客服", "name_en": "Customer Service" },
+      { "slug": "proposals", "name_zh": "提案", "name_en": "Proposals" },
+      { "slug": "quotations", "name_zh": "报价", "name_en": "Quotations" },
+      { "slug": "entrepreneurship", "name_zh": "创业", "name_en": "Entrepreneurship" },
+      { "slug": "ecommerce", "name_zh": "电子商务", "name_en": "E-commerce" }
+    ]
+  },
+  {
+    "slug": "finance-legal",
+    "name_zh": "财务、法律与合规",
+    "name_en": "Finance, Legal & Compliance",
+    "icon": "scale",
+    "description": "财务分析、法律研究和合规审查相关的 Agent Skill",
+    "children": [
+      { "slug": "financial-analysis", "name_zh": "财务分析", "name_en": "Financial Analysis" },
+      { "slug": "accounting", "name_zh": "会计", "name_en": "Accounting" },
+      { "slug": "budgeting", "name_zh": "预算", "name_en": "Budgeting" },
+      { "slug": "tax", "name_zh": "税务", "name_en": "Tax" },
+      { "slug": "investment-research", "name_zh": "投资研究", "name_en": "Investment Research" },
+      { "slug": "contract-review", "name_zh": "合同审阅", "name_en": "Contract Review" },
+      { "slug": "legal-research", "name_zh": "法律研究", "name_en": "Legal Research" },
+      { "slug": "ip", "name_zh": "知识产权", "name_en": "Intellectual Property" },
+      { "slug": "privacy-compliance", "name_zh": "隐私合规", "name_en": "Privacy Compliance" },
+      { "slug": "policy-analysis", "name_zh": "政策分析", "name_en": "Policy Analysis" }
+    ]
+  },
+  {
+    "slug": "automation-connectors",
+    "name_zh": "自动化与连接器",
+    "name_en": "Automation & Connectors",
+    "icon": "zap",
+    "description": "工作流自动化、API 集成和平台连接相关的 Agent Skill",
+    "children": [
+      { "slug": "browser-automation", "name_zh": "浏览器自动化", "name_en": "Browser Automation" },
+      { "slug": "workflow-automation", "name_zh": "工作流自动化", "name_en": "Workflow Automation" },
+      { "slug": "api-integration", "name_zh": "API 集成", "name_en": "API Integration" },
+      { "slug": "webhooks", "name_zh": "Webhook", "name_en": "Webhooks" },
+      { "slug": "mcp-connectors", "name_zh": "MCP 连接器", "name_en": "MCP Connectors" },
+      { "slug": "messaging-platforms", "name_zh": "消息平台", "name_en": "Messaging Platforms" },
+      { "slug": "no-code", "name_zh": "无代码", "name_en": "No-code" },
+      { "slug": "rpa", "name_zh": "RPA", "name_en": "RPA" },
+      { "slug": "file-sync", "name_zh": "文件同步", "name_en": "File Sync" },
+      { "slug": "data-sync", "name_zh": "数据同步", "name_en": "Data Sync" }
+    ]
+  },
+  {
+    "slug": "education-learning",
+    "name_zh": "教育与学习",
+    "name_en": "Education & Learning",
+    "icon": "graduation-cap",
+    "description": "教学设计、学习辅助和知识获取相关的 Agent Skill",
+    "children": [
+      { "slug": "instructional-design", "name_zh": "教学设计", "name_en": "Instructional Design" },
+      { "slug": "courses", "name_zh": "课程", "name_en": "Courses" },
+      { "slug": "tutoring", "name_zh": "辅导", "name_en": "Tutoring" },
+      { "slug": "exams", "name_zh": "考试", "name_en": "Exams" },
+      { "slug": "language-learning", "name_zh": "语言学习", "name_en": "Language Learning" },
+      { "slug": "flashcards", "name_zh": "知识卡片", "name_en": "Flashcards" },
+      { "slug": "exercise-generation", "name_zh": "练习生成", "name_en": "Exercise Generation" },
+      { "slug": "learning-plans", "name_zh": "学习计划", "name_en": "Learning Plans" },
+      { "slug": "children-education", "name_zh": "儿童教育", "name_en": "Children Education" },
+      { "slug": "vocational-training", "name_zh": "职业培训", "name_en": "Vocational Training" }
+    ]
+  },
+  {
+    "slug": "personal-productivity",
+    "name_zh": "个人效率与职业发展",
+    "name_en": "Personal Productivity & Career",
+    "icon": "target",
+    "description": "个人效率提升、职业发展和日常生活管理相关的 Agent Skill",
+    "children": [
+      { "slug": "task-management", "name_zh": "任务管理", "name_en": "Task Management" },
+      { "slug": "time-management", "name_zh": "时间管理", "name_en": "Time Management" },
+      { "slug": "personal-knowledge", "name_zh": "个人知识库", "name_en": "Personal Knowledge Base" },
+      { "slug": "resume", "name_zh": "简历", "name_en": "Resume" },
+      { "slug": "job-hunting", "name_zh": "求职", "name_en": "Job Hunting" },
+      { "slug": "interview-prep", "name_zh": "面试", "name_en": "Interview Prep" },
+      { "slug": "career-planning", "name_zh": "职业规划", "name_en": "Career Planning" },
+      { "slug": "habits", "name_zh": "习惯", "name_en": "Habits" },
+      { "slug": "travel-planning", "name_zh": "旅行计划", "name_en": "Travel Planning" },
+      { "slug": "life-management", "name_zh": "生活管理", "name_en": "Life Management" }
+    ]
+  },
+  {
+    "slug": "industry-professional",
+    "name_zh": "行业与专业场景",
+    "name_en": "Industry & Professional",
+    "icon": "globe",
+    "description": "特定行业和专业领域的 Agent Skill",
+    "children": [
+      { "slug": "healthcare", "name_zh": "医疗健康", "name_en": "Healthcare" },
+      { "slug": "scientific-research", "name_zh": "科研", "name_en": "Scientific Research" },
+      { "slug": "geospatial", "name_zh": "地理空间", "name_en": "Geospatial" },
+      { "slug": "finance-industry", "name_zh": "金融", "name_en": "Finance" },
+      { "slug": "legal-industry", "name_zh": "法律", "name_en": "Legal" },
+      { "slug": "ecommerce-industry", "name_zh": "电商", "name_en": "E-commerce" },
+      { "slug": "gaming-industry", "name_zh": "游戏", "name_en": "Gaming" },
+      { "slug": "real-estate", "name_zh": "房地产", "name_en": "Real Estate" },
+      { "slug": "manufacturing", "name_zh": "制造", "name_en": "Manufacturing" },
+      { "slug": "agriculture", "name_zh": "农业", "name_en": "Agriculture" },
+      { "slug": "logistics", "name_zh": "物流", "name_en": "Logistics" },
+      { "slug": "blockchain", "name_zh": "区块链", "name_en": "Blockchain" },
+      { "slug": "government", "name_zh": "政务", "name_en": "Government" },
+      { "slug": "nonprofit", "name_zh": "公益", "name_en": "Nonprofit" }
+    ]
+  }
+]

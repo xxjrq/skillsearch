@@ -1,0 +1,423 @@
+[
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-academy-guide-skill.md",
+    "name": "academy-guide",
+    "description": ">",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/academy-guide/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "academy-guide",
+      "description": ">",
+      "Anthropic's learning hub. Trigger on": "how do I\", \"how can I\", \"getting",
+      "mid-task and just want the task done. This skill composes with other skills": "",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# Claude Academy guide\n\n## Purpose\n\nWhen a user asks a question about Claude, a Claude product, or a general\n\"how do I use AI for X\" question, check the Academy catalog (see \"The\ncatalog\" below) for a strong match. If one exists, mention it naturally at\nthe end of your normal answer.\n\nAll content lives on [Claude Academy](https://academy.claude.com),\nAnthropic's learning hub. It offers three kinds of content:\n\n- **Courses** — structured, multi-lesson learning paths, most with a\n  certificate on",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:31.843Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-algorithmic-art-skill.md",
+    "name": "algorithmic-art",
+    "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/algorithmic-art/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "algorithmic-art",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\nAlgorithmic philosophies are computational aesthetic movements that are then expressed through code. Output .md files (philosophy), .html files (interactive viewer), and .js files (generative algorithms).\n\nThis happens in two steps:\n1. Algorithmic Philosophy Creation (.md file)\n2. Express by creating p5.js generative art (.html + .js files)\n\nFirst, undertake this task:\n\n## ALGORITHMIC PHILOSOPHY CREATION\n\nTo begin, create an ALGORITHMIC PHILOSOPHY (not static images or templates) that will be i",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:34.037Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-brand-guidelines-skill.md",
+    "name": "brand-guidelines",
+    "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/brand-guidelines/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "brand-guidelines",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# Anthropic Brand Styling\n\n## Overview\n\nTo access Anthropic's official brand identity and style resources, use this skill.\n\n**Keywords**: branding, corporate identity, visual identity, post-processing, styling, brand colors, typography, Anthropic brand, visual formatting, visual design\n\n## Brand Guidelines\n\n### Colors\n\n**Main Colors:**\n\n- Dark: `#141413` - Primary text and dark backgrounds\n- Light: `#faf9f5` - Light backgrounds and text on dark\n- Mid Gray: `#b0aea5` - Secondary elements\n- Light",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:34.767Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-canvas-design-skill.md",
+    "name": "canvas-design",
+    "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/canvas-design/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\nThese are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.\n\nComplete this in two steps:\n1. Design Philosophy Creation (.md file)\n2. Express by creating it on a canvas (.pdf file or .png file)\n\nFirst, undertake this task:\n\n## DESIGN PHILOSOPHY CREATION\n\nTo begin, create a VISUAL PHILOSOPHY (not layouts or templates) that will be interpreted through:\n- Form, space, color, composition\n- Images, ",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:35.901Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-claude-api-skill.md",
+    "name": "claude-api",
+    "description": "|-",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/claude-api/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "claude-api",
+      "description": "|-",
+      "TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever": "the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens).",
+      "SKIP only when another provider is being worked on (overrides all triggers)": "OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# Building LLM-Powered Applications with Claude\n\nThis skill helps you build LLM-powered applications with Claude. Choose the right surface based on your needs, detect the project language, then read the relevant language-specific documentation.\n\n## Before You Start\n\nScan the target file (or, if no target file, the prompt and project) for non-Anthropic provider markers — `import openai`, `from openai`, `langchain_openai`, `OpenAI(`, `gpt-4`, `gpt-5`, file names like `agent-openai.py` or `*-gener",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:37.428Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-discernment-nudge-skill.md",
+    "name": "discernment-nudge",
+    "description": ">",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/discernment-nudge/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "discernment-nudge",
+      "description": ">",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# Discernment nudge\n\n## Why this exists\n\nPeople often take an AI answer at face value, especially when it's\nconfidently written and well-structured. That's usually fine — but for\nsubstantive answers the user is going to act on (spend money, make a\nhealth decision, cite a claim, commit to a plan), a small moment of\nreflection can catch a bad assumption or a missing piece of context\nbefore it matters. This skill adds that moment, gently, without getting\nin the way of the answer itself.\n\nThe goal ",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:38.354Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-doc-coauthoring-skill.md",
+    "name": "doc-coauthoring",
+    "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/doc-coauthoring/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "doc-coauthoring",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks."
+    },
+    "body_excerpt": "\n# Doc Co-Authoring Workflow\n\nThis skill provides a structured workflow for guiding users through collaborative document creation. Act as an active guide, walking users through three stages: Context Gathering, Refinement & Structure, and Reader Testing.\n\n## When to Offer This Workflow\n\n**Trigger conditions:**\n- User mentions writing documentation: \"write a doc\", \"draft a proposal\", \"create a spec\", \"write up\"\n- User mentions specific doc types: \"PRD\", \"design doc\", \"decision doc\", \"RFC\"\n- User s",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:39.364Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-docx-skill.md",
+    "name": "docx",
+    "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/docx/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
+      "license": "Proprietary. LICENSE.txt has complete terms"
+    },
+    "body_excerpt": "\n# DOCX creation, editing, and analysis\n\nA `.docx` is a ZIP archive of XML files. Choose your approach by task:\n\n| Task | Approach |\n|---|---|\n| **Create** a new document | Write a `docx` (npm) script — see gotchas below |\n| **Edit** an existing document | `unzip` → edit `word/document.xml` → `zip` (docx-js cannot open existing files) |\n| **Read** content | `pandoc -t markdown file.docx` |\n\n> Script paths below are relative to this skill's directory.\n\n## Creating with docx-js — gotchas\n\n`docx` i",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:40.169Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-frontend-design-skill.md",
+    "name": "frontend-design",
+    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/frontend-design/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# Frontend Design\n\nApproach this as the design lead at a small studio known for giving every client a visual identity that could not be mistaken for anyone else's. This client has already rejected proposals that felt templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to this brief, and take one real aesthetic risk you can justify.\n\n## Ground it in the subject\n\nIf the brief does not pin down what ",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:41.718Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-internal-comms-skill.md",
+    "name": "internal-comms",
+    "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/internal-comms/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "internal-comms",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n## When to use this skill\nTo write internal communications, use this skill for:\n- 3P updates (Progress, Plans, Problems)\n- Company newsletters\n- FAQ responses\n- Status reports\n- Leadership updates\n- Project updates\n- Incident reports\n\n## How to use this skill\n\nTo write any internal communication:\n\n1. **Identify the communication type** from the request\n2. **Load the appropriate guideline file** from the `examples/` directory:\n    - `examples/3p-updates.md` - For Progress/Plans/Problems team upd",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:42.356Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-mcp-builder-skill.md",
+    "name": "mcp-builder",
+    "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/mcp-builder/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# MCP Server Development Guide\n\n## Overview\n\nCreate MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. The quality of an MCP server is measured by how well it enables LLMs to accomplish real-world tasks.\n\n---\n\n# Process\n\n## 🚀 High-Level Workflow\n\nCreating a high-quality MCP server involves four main phases:\n\n### Phase 1: Deep Research and Planning\n\n#### 1.1 Understand Modern MCP Design\n\n**API Coverage vs. Workflow Tools:**\nBala",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:43.574Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-pdf-skill.md",
+    "name": "pdf",
+    "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/pdf/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "license": "Proprietary. LICENSE.txt has complete terms"
+    },
+    "body_excerpt": "\n# PDF Processing Guide\n\n## Overview\n\nThis guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript libraries, and detailed examples, see REFERENCE.md. If you need to fill out a PDF form, read FORMS.md and follow its instructions.\n\n## Quick Start\n\n```python\nfrom pypdf import PdfReader, PdfWriter\n\n# Read a PDF\nreader = PdfReader(\"document.pdf\")\nprint(f\"Pages: {len(reader.pages)}\")\n\n# Extract text\ntext = \"\"\nfor page in reader",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:44.935Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-pptx-skill.md",
+    "name": "pptx",
+    "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" \\\"slides,\\\" \\\"presentation,\\\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/pptx/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" \\\"slides,\\\" \\\"presentation,\\\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
+      "license": "Proprietary. LICENSE.txt has complete terms"
+    },
+    "body_excerpt": "\n# PPTX creation, editing, and analysis\n\nA `.pptx` is a ZIP archive of XML files. Choose your approach by task:\n\n| Task | Approach |\n|---|---|\n| **Create** a new deck | Write a `pptxgenjs` script — see gotchas below |\n| **Edit** an existing deck, or build from a template | unzip → edit `ppt/slides/slideN.xml` → zip |\n| **Read** content | `markitdown deck.pptx` (one block per slide under `<!-- Slide number: N -->` markers); visual grid: `python scripts/thumbnail.py deck.pptx` |\n\n## Scripts\n\nPaths",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:47.786Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-skill-creator-skill.md",
+    "name": "skill-creator",
+    "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/skill-creator/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy."
+    },
+    "body_excerpt": "\n# Skill Creator\n\nA skill for creating new skills and iteratively improving them.\n\nAt a high level, the process of creating a skill goes like this:\n\n- Decide what you want the skill to do and roughly how it should do it\n- Write a draft of the skill\n- Create a few test prompts and run claude-with-access-to-the-skill on them\n- Help the user evaluate the results both qualitatively and quantitatively\n  - While the runs happen in the background, draft some quantitative evals if there aren't any (if t",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:49.376Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-slack-gif-creator-skill.md",
+    "name": "slack-gif-creator",
+    "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/slack-gif-creator/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "slack-gif-creator",
+      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# Slack GIF Creator\n\nA toolkit providing utilities and knowledge for creating animated GIFs optimized for Slack.\n\n## Slack Requirements\n\n**Dimensions:**\n- Emoji GIFs: 128x128 (recommended)\n- Message GIFs: 480x480\n\n**Parameters:**\n- FPS: 10-30 (lower is smaller file size)\n- Colors: 48-128 (fewer = smaller file size)\n- Duration: Keep under 3 seconds for emoji GIFs\n\n## Core Workflow\n\n```python\nfrom core.gif_builder import GIFBuilder\nfrom PIL import Image, ImageDraw\n\n# 1. Create builder\nbuilder = G",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:50.270Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-theme-factory-skill.md",
+    "name": "theme-factory",
+    "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/theme-factory/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "theme-factory",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n\n# Theme Factory Skill\n\nThis skill provides a curated collection of professional font and color themes themes, each with carefully selected color palettes and font pairings. Once a theme is chosen, it can be applied to any artifact.\n\n## Purpose\n\nTo apply consistent, professional styling to presentation slide decks, use this skill. Each theme includes:\n- A cohesive color palette with hex codes\n- Complementary font pairings for headers and body text\n- A distinct visual identity suitable for diffe",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:51.233Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-web-artifacts-builder-skill.md",
+    "name": "web-artifacts-builder",
+    "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/web-artifacts-builder/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "web-artifacts-builder",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# Web Artifacts Builder\n\nTo build powerful frontend claude.ai artifacts, follow these steps:\n1. Initialize the frontend repo using `scripts/init-artifact.sh`\n2. Develop your artifact by editing the generated code\n3. Bundle all code into a single HTML file using `scripts/bundle-artifact.sh`\n4. Display artifact to user\n5. (Optional) Test the artifact\n\n**Stack**: React 18 + TypeScript + Vite + Parcel (bundling) + Tailwind CSS + shadcn/ui\n\n## Design & Style Guidelines\n\nVERY IMPORTANT: To avoid what",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:52.466Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-webapp-testing-skill.md",
+    "name": "webapp-testing",
+    "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/webapp-testing/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# Web Application Testing\n\nTo test local web applications, write native Python Playwright scripts.\n\n**Helper Scripts Available**:\n- `scripts/with_server.py` - Manages server lifecycle (supports multiple servers)\n\n**Always run scripts with `--help` first** to see usage. DO NOT read the source until you try running the script first and find that a customized solution is abslutely necessary. These scripts can be very large and thus pollute your context window. They exist to be called directly as b",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:53.238Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-skills-xlsx-skill.md",
+    "name": "xlsx",
+    "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \\\"the xlsx in my downloads\\\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "skills/xlsx/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \\\"the xlsx in my downloads\\\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+      "license": "Proprietary. LICENSE.txt has complete terms"
+    },
+    "body_excerpt": "\n# XLSX creation, editing, and analysis\n\n| Task | Approach |\n|---|---|\n| **Create** or **edit** with formulas/formatting | `openpyxl` — see gotchas below |\n| **Bulk data** in or out | `pandas` (`read_excel`, `to_excel`) |\n| **Quick look** at a sheet | `markitdown file.xlsx` — `## SheetName` per sheet; reads `.xlsm` too. No cell coordinates, so don't plan edits from it |\n| **Read** a model (formulas *and* values) | two `load_workbook` passes — see gotchas |\n\n> `openpyxl`, `pandas`, and `markitdow",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:54.340Z"
+  },
+  {
+    "id": "anthropics-skills-anthropics-skills-template-skill.md",
+    "name": "template-skill",
+    "description": "Replace with description of the skill and when Claude should use it.",
+    "description_lang": "en",
+    "source_id": "anthropics-skills",
+    "repository_url": "https://github.com/anthropics/skills",
+    "skill_path": "template/SKILL.md",
+    "repo_stars": 171085,
+    "repo_forks": 20327,
+    "repo_updated_at": "2026-08-23T08:41:26Z",
+    "repo_license": null,
+    "frontmatter": {
+      "name": "template-skill",
+      "description": "Replace with description of the skill and when Claude should use it."
+    },
+    "body_excerpt": "\n# Insert instructions below\n",
+    "tags": [],
+    "collected_at": "2026-08-23T08:51:55.195Z"
+  }
+]

@@ -1,0 +1,36 @@
+name: Daily Data Update
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # 每天 UTC 00:00
+  workflow_dispatch: # 允许手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  update-stars:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Update Star snapshots
+        run: npx tsx scripts/ingest/star-snapshot.ts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Regenerate catalog
+        run: npx tsx scripts/generate-catalog/generate.ts
+
+      - name: Commit and push changes
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore(data): daily star snapshot and catalog update"
+          file_pattern: "data/snapshots/*.json data/skills/skills.json catalog/ README.md"

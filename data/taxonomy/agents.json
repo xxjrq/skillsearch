@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "codex",
+    "name_zh": "Codex",
+    "name_en": "Codex",
+    "icon": "terminal",
+    "description": "OpenAI Codex CLI 编码 Agent"
+  },
+  {
+    "slug": "claude-code",
+    "name_zh": "Claude Code",
+    "name_en": "Claude Code",
+    "icon": "message-square",
+    "description": "Anthropic Claude Code CLI 编码 Agent"
+  },
+  {
+    "slug": "cursor",
+    "name_zh": "Cursor",
+    "name_en": "Cursor",
+    "icon": "mouse-pointer",
+    "description": "Cursor AI 代码编辑器"
+  },
+  {
+    "slug": "gemini-cli",
+    "name_zh": "Gemini CLI",
+    "name_en": "Gemini CLI",
+    "icon": "sparkles",
+    "description": "Google Gemini CLI 编码 Agent"
+  },
+  {
+    "slug": "opencode",
+    "name_zh": "OpenCode",
+    "name_en": "OpenCode",
+    "icon": "code-2",
+    "description": "OpenCode 开源编码 Agent"
+  },
+  {
+    "slug": "openclaw",
+    "name_zh": "OpenClaw",
+    "name_en": "OpenClaw",
+    "icon": "zap",
+    "description": "OpenClaw 编码 Agent"
+  },
+  {
+    "slug": "workbuddy",
+    "name_zh": "WorkBuddy",
+    "name_en": "WorkBuddy",
+    "icon": "briefcase",
+    "description": "WorkBuddy 工作助手平台"
+  },
+  {
+    "slug": "universal",
+    "name_zh": "通用",
+    "name_en": "Universal",
+    "icon": "globe",
+    "description": "兼容所有 Agent 平台的通用 Skill"
+  }
+]

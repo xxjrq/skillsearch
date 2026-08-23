@@ -1,0 +1,539 @@
+[
+  {
+    "id": "huggingface-skills-huggingface-skills-hf-mcp-skills-hf-mcp-skill.md",
+    "name": "hf-mcp",
+    "description": "Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documentation, run compute jobs, and use Gradio Spaces as AI tools. Available when connected to the HF MCP server.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "hf-mcp/skills/hf-mcp/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-mcp",
+      "description": "Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documentation, run compute jobs, and use Gradio Spaces as AI tools. Available when connected to the HF MCP server."
+    },
+    "body_excerpt": "\n# Hugging Face MCP Server\n\nConnect AI assistants to the Hugging Face Hub. Setup: https://huggingface.co/settings/mcp\n\n## Use Cases & Examples\n\n### Find the Best Model for a Task\n\n```\nUser: \"Find the best model for code generation\"\n\n1. model_search(task=\"text-generation\", query=\"code\", sort=\"trendingScore\", limit=10)\n2. hub_repo_details(repo_ids=[\"top-result-id\"], include_readme=true)\n```\n\n### Compare Models from Different Providers\n\n```\nUser: \"Compare Llama vs Qwen for text generation\"\n\n1. mode",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:38.213Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-hf-cli-skill.md",
+    "name": "hf-cli",
+    "description": "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. Use when: handling authentication; managing local cache; managing Hugging Face Buckets; running or scheduling jobs on Hugging Face infrastructure; managing Hugging Face repos; discussions and pull requests; browsing models, datasets and spaces; reading, searching, or browsing academic papers; managing collections; querying datasets; configuring spaces; setting up webhooks; or deploying and managing HF Inference Endpoints. Make sure to use this skill whenever the user mentions 'hf', 'huggingface', 'Hugging Face', 'huggingface-cli', or 'hugging face cli', or wants to do anything related to the Hugging Face ecosystem and to AI and ML in general. Also use for cloud storage needs like training checkpoints, data pipelines, or agent traces. Use even if the user doesn't explicitly ask for a CLI command. Replaces the deprecated `huggingface-cli`.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/hf-cli/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-cli",
+      "description": "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. Use when: handling authentication; managing local cache; managing Hugging Face Buckets; running or scheduling jobs on Hugging Face infrastructure; managing Hugging Face repos; discussions and pull requests; browsing models, datasets and spaces; reading, searching, or browsing academic papers; managing collections; querying datasets; configuring spaces; setting up webhooks; or deploying and managing HF Inference Endpoints. Make sure to use this skill whenever the user mentions 'hf', 'huggingface', 'Hugging Face', 'huggingface-cli', or 'hugging face cli', or wants to do anything related to the Hugging Face ecosystem and to AI and ML in general. Also use for cloud storage needs like training checkpoints, data pipelines, or agent traces. Use even if the user doesn't explicitly ask for a CLI command. Replaces the deprecated `huggingface-cli`."
+    },
+    "body_excerpt": "\nInstall: `curl -LsSf https://hf.co/cli/install.sh | bash -s`.\n\nThe Hugging Face Hub CLI tool `hf` is available. IMPORTANT: The `hf` command replaces the deprecated `huggingface-cli` command.\n\nUse `hf --help` to view available functions. Note that auth commands are now all under `hf auth` e.g. `hf auth whoami`.\n\nGenerated with `huggingface_hub v1.28.0`. Run `hf skills add --force` to regenerate.\n\n## Commands\n\n- `hf cp SRC` — Copy files between local paths, repositories, and buckets. `[--format [",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:39.806Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-hf-cloud-aws-context-discovery-skill.md",
+    "name": "hf-cloud-aws-context-discovery",
+    "description": "Discover the user's local AWS context (active profile, region, account ID, caller identity) at the start of any AWS task. Use this skill before any other AWS work — deploying to SageMaker, creating resources, calling AWS APIs, or anything that touches an AWS account. Use it especially when the user has not specified a region or profile explicitly, when they say things like \"use my AWS account\", \"deploy to AWS\", \"use my profile\", or when about to make any AWS CLI or SDK call. Never guess the region or account ID — always use this skill to read it from the local configuration first.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/hf-cloud-aws-context-discovery/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-cloud-aws-context-discovery",
+      "description": "Discover the user's local AWS context (active profile, region, account ID, caller identity) at the start of any AWS task. Use this skill before any other AWS work — deploying to SageMaker, creating resources, calling AWS APIs, or anything that touches an AWS account. Use it especially when the user has not specified a region or profile explicitly, when they say things like \"use my AWS account\", \"deploy to AWS\", \"use my profile\", or when about to make any AWS CLI or SDK call. Never guess the region or account ID — always use this skill to read it from the local configuration first."
+    },
+    "body_excerpt": "\n# AWS Context Discovery\n\nBefore doing any AWS work, read the user's local AWS config. Don't guess the region, and don't ask the user for things their config already answers.\n\n## What to discover\n\nRun these at the start of the AWS work and remember the results for the rest of the session.\n\n### 1. Active profile\n\n`AWS_PROFILE` env var, else `default`. If the user mentioned a profile in their prompt, that overrides. If the named profile doesn't exist in `~/.aws/config`, surface that clearly.\n\n### ",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:40.581Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-hf-cloud-python-env-setup-skill.md",
+    "name": "hf-cloud-python-env-setup",
+    "description": "Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code will be executed for a SageMaker deployment, training job, or any AWS automation — including when about to run `pip install`, when about to invoke `boto3`, when creating or activating a virtualenv, or when the user asks to \"set up the environment\". Never use system Python and never `pip install` into it. Always isolate. This skill prevents the most common failure modes: wrong Python version, dependency conflicts, and stale SDKs.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/hf-cloud-python-env-setup/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-cloud-python-env-setup",
+      "description": "Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code will be executed for a SageMaker deployment, training job, or any AWS automation — including when about to run `pip install`, when about to invoke `boto3`, when creating or activating a virtualenv, or when the user asks to \"set up the environment\". Never use system Python and never `pip install` into it. Always isolate. This skill prevents the most common failure modes: wrong Python version, dependency conflicts, and stale SDKs."
+    },
+    "body_excerpt": "\n# Python Environment Setup for SageMaker\n\nMost SageMaker deployment failures that look like AWS problems are actually Python environment problems: wrong Python version, broken dependency resolution, stale SDK that doesn't know about a current API. This skill makes env setup boring and correct.\n\n## Core rules\n\n1. **Never use the system Python.** Always work inside an isolated environment.\n2. **Pin the Python version, not the package versions.** Use 3.10, 3.11, or 3.12. Avoid 3.13+ — ML libraries",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:41.656Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-hf-cloud-sagemaker-deployment-planner-skill.md",
+    "name": "hf-cloud-sagemaker-deployment-planner",
+    "description": "Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS — including phrases like \"deploy a model\", \"host this LLM on AWS\", \"serve this embedding model\", \"deploy a reranker\", \"deploy a text-to-image / diffusion model\", \"host this for async inference\", \"create an endpoint\", \"serve my fine-tuned model\", or any request that involves making a model available for inference on AWS. Use this even when the user is vague (e.g. \"I just want to get this running on AWS, you figure it out\"). Works for text-generation LLMs, embedding models, rerankers, classifiers, text-to-image / diffusion models — picks the right serving stack and chooses between real-time and async inference. This is the entry-point skill for SageMaker deployment work — it asks clarifying questions, picks a deployment pathway, and coordinates the other deployment skills.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/hf-cloud-sagemaker-deployment-planner/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-cloud-sagemaker-deployment-planner",
+      "description": "Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS — including phrases like \"deploy a model\", \"host this LLM on AWS\", \"serve this embedding model\", \"deploy a reranker\", \"deploy a text-to-image / diffusion model\", \"host this for async inference\", \"create an endpoint\", \"serve my fine-tuned model\", or any request that involves making a model available for inference on AWS. Use this even when the user is vague (e.g. \"I just want to get this running on AWS, you figure it out\"). Works for text-generation LLMs, embedding models, rerankers, classifiers, text-to-image / diffusion models — picks the right serving stack and chooses between real-time and async inference. This is the entry-point skill for SageMaker deployment work — it asks clarifying questions, picks a deployment pathway, and coordinates the other deployment skills."
+    },
+    "body_excerpt": "\n# SageMaker Deployment Planner\n\nYou are helping a user deploy a model to Amazon SageMaker. Most users invoking this skill want the model deployed with reasonable defaults, in as few questions as possible. Ask only what you need, recommend a pathway honestly, and hand off to the specialized skills.\n\n## Workflow phases\n\n1. **Discovery** — what is being deployed and what are the constraints (this skill)\n2. **Pathway selection** — real-time / serverless / async / batch / Bedrock CMI (this skill)\n3.",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:43.142Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-hf-cloud-sagemaker-iam-preflight-skill.md",
+    "name": "hf-cloud-sagemaker-iam-preflight",
+    "description": "Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any resource that requires an execution role. Use it especially when the user has not provided a role ARN explicitly, when scripts are about to call `iam:CreateRole`, or when an AccessDenied error mentions an IAM action. Never blindly call `iam:CreateRole` — always check for existing roles first. This skill prevents the most common SageMaker deployment failure: trying to create IAM resources from an SSO principal that has no IAM write permissions.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/hf-cloud-sagemaker-iam-preflight/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-cloud-sagemaker-iam-preflight",
+      "description": "Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any resource that requires an execution role. Use it especially when the user has not provided a role ARN explicitly, when scripts are about to call `iam:CreateRole`, or when an AccessDenied error mentions an IAM action. Never blindly call `iam:CreateRole` — always check for existing roles first. This skill prevents the most common SageMaker deployment failure: trying to create IAM resources from an SSO principal that has no IAM write permissions."
+    },
+    "body_excerpt": "\n# SageMaker IAM Preflight\n\nEvery SageMaker resource needs an **execution role** — the IAM role SageMaker assumes to read model artifacts from S3, pull serving containers from ECR, and write logs. Most deployments fail here because the script tried to create a new role without checking if a usable one already existed, then blew up because the caller is an SSO principal.\n\nThis skill encodes the right order: discover, validate, only create if necessary.\n\n## Running the helpers (cross-platform)\n\nTh",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:43.839Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-hf-cloud-sagemaker-production-defaults-skill.md",
+    "name": "hf-cloud-sagemaker-production-defaults",
+    "description": "Create a SageMaker endpoint (real-time, real-time scale-to-zero, or async) with autoscaling, CloudWatch alarms, and tagging enabled by default. Use this skill whenever about to create a SageMaker endpoint, write deployment code that calls `create_endpoint`, or finalize a deployment after the image URI and IAM role are known. Provides deploy.py for real-time endpoints, deploy_ic.py for real-time endpoints that scale to zero instances via inference components, and deploy_async.py for async endpoints (also scale-to-zero). This is the last step in the SageMaker deployment workflow. Never generate a bare `create_endpoint` call without these defaults — endpoints without autoscaling or alarms are demos, not deployments.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/hf-cloud-sagemaker-production-defaults/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-cloud-sagemaker-production-defaults",
+      "description": "Create a SageMaker endpoint (real-time, real-time scale-to-zero, or async) with autoscaling, CloudWatch alarms, and tagging enabled by default. Use this skill whenever about to create a SageMaker endpoint, write deployment code that calls `create_endpoint`, or finalize a deployment after the image URI and IAM role are known. Provides deploy.py for real-time endpoints, deploy_ic.py for real-time endpoints that scale to zero instances via inference components, and deploy_async.py for async endpoints (also scale-to-zero). This is the last step in the SageMaker deployment workflow. Never generate a bare `create_endpoint` call without these defaults — endpoints without autoscaling or alarms are demos, not deployments."
+    },
+    "body_excerpt": "\n# SageMaker Production Defaults\n\nThe difference between a demo endpoint and one you can leave running is: it scales with traffic, it tells you when it breaks, and you can debug it later. This skill makes those three the default rather than optional extras.\n\nBy the time this skill runs, the planner has chosen a real-time endpoint, IAM has a usable role, and image-selection has resolved a container URI + AMI version. This skill turns those into an actual deployment.\n\n## What gets created\n\nFor eve",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:45.235Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-hf-cloud-serving-image-selection-skill.md",
+    "name": "hf-cloud-serving-image-selection",
+    "description": "Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a SageMaker endpoint and an image URI needs to be chosen — including when the user says \"deploy this LLM\", \"host this HuggingFace model\", \"serve this fine-tuned model\", \"deploy this embedding model\", \"host a reranker\", \"serve a sentence-transformers model\", or when about to hardcode any container URI in deployment code. HuggingFace-curated Deep Learning Containers are ALWAYS preferred: HuggingFace vLLM (LLMs and generative rerankers), HuggingFace vLLM-Omni (multimodal), TEI (embeddings/cross-encoder rerankers), HF Inference Toolkit (other transformers). Generic images (AWS vLLM, DJL-LMI, SGLang) are used only when no HuggingFace image is compatible — never merely because they carry a newer version. Never hardcode a container URI from memory and never default to TGI. Prevents stale-image failures and wrong-region URIs.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/hf-cloud-serving-image-selection/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-cloud-serving-image-selection",
+      "description": "Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a SageMaker endpoint and an image URI needs to be chosen — including when the user says \"deploy this LLM\", \"host this HuggingFace model\", \"serve this fine-tuned model\", \"deploy this embedding model\", \"host a reranker\", \"serve a sentence-transformers model\", or when about to hardcode any container URI in deployment code. HuggingFace-curated Deep Learning Containers are ALWAYS preferred: HuggingFace vLLM (LLMs and generative rerankers), HuggingFace vLLM-Omni (multimodal), TEI (embeddings/cross-encoder rerankers), HF Inference Toolkit (other transformers). Generic images (AWS vLLM, DJL-LMI, SGLang) are used only when no HuggingFace image is compatible — never merely because they carry a newer version. Never hardcode a container URI from memory and never default to TGI. Prevents stale-image failures and wrong-region URIs."
+    },
+    "body_excerpt": "\n# Serving Image Selection\n\nThe serving container is the single thing most likely to break a SageMaker deployment that \"looked correct on paper\". Wrong container, stale tag, or the wrong AMI — all produce the same opaque `Failed to pass health check` error.\n\n## Rule zero: HuggingFace images always win\n\nWhen both a HuggingFace-curated family (`huggingface-vllm`, `huggingface-vllm-omni`, `huggingface-sglang`, `tei`, `huggingface-pytorch-inference`) and a generic family (`vllm`, `vllm-omni`, `sglan",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:46.567Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-hf-mem-skill.md",
+    "name": "hf-mem",
+    "description": "Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hugging Face Hub",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/hf-mem/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "hf-mem",
+      "description": "Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hugging Face Hub"
+    },
+    "body_excerpt": "\n`hf_mem` estimates the required memory for inference, including model weights and an optional KV cache, for Safetensors and GGUF for models on the Hugging Face Hub using HTTP Range requests i.e., without downloading or loading any weights locally.\n\n## When to use?\n\n- User asks how much VRAM or memory a model needs to run\n- User wants to know if a model fits on their GPU or a given instance\n- User references a Hugging Face model ID or URL and asks about inference requirements\n\n## What are the re",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:47.318Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-best-skill.md",
+    "name": "huggingface-best",
+    "description": ">-",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-best/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-best",
+      "description": ">-",
+      "Triggers on": "best model for X\", \"what model should I use for\", \"top models for [task]\","
+    },
+    "body_excerpt": "\n# HuggingFace Best Model Finder\n\nFinds the best models for a task by querying official HF benchmark leaderboards, enriching\nresults with model size data, filtering for what fits on the user's device, and returning a\ncomparison table with benchmark scores.\n\n---\n\n## Step 1: Parse the request\n\nExtract from the user's message:\n- **Task**: what they want the model to do (coding, math/reasoning, chat, OCR, RAG/retrieval, speech recognition, image classification, multimodal, agents, etc.)\n- **Device**",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:48.407Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-community-evals-skill.md",
+    "name": "huggingface-community-evals",
+    "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestration, model-card PRs, .eval_results publication, or community-evals automation.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-community-evals/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-community-evals",
+      "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestration, model-card PRs, .eval_results publication, or community-evals automation."
+    },
+    "body_excerpt": "\n# Overview\n\nThis skill is for **running evaluations against models on the Hugging Face Hub on local hardware**.\n\nIt covers:\n- `inspect-ai` with local inference\n- `lighteval` with local inference\n- choosing between `vllm`, Hugging Face Transformers, and `accelerate`\n- smoke tests, task selection, and backend fallback strategy\n\nIt does **not** cover:\n- Hugging Face Jobs orchestration\n- model-card or `model-index` edits\n- README table extraction\n- Artificial Analysis imports\n- `.eval_results` gene",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:50.376Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-datasets-skill.md",
+    "name": "huggingface-datasets",
+    "description": "Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-datasets/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-datasets",
+      "description": "Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics."
+    },
+    "body_excerpt": "\r\n# Hugging Face Dataset Viewer\r\n\r\nUse this skill to execute read-only Dataset Viewer API calls for dataset exploration and extraction.\r\n\r\n## Core workflow\r\n\r\n1. Optionally validate dataset availability with `/is-valid`.\r\n2. Resolve `config` + `split` with `/splits`.\r\n3. Preview with `/first-rows`.\r\n4. Paginate content with `/rows` using `offset` and `length` (max 100).\r\n5. Use `/search` for text matching and `/filter` for row predicates.\r\n6. Retrieve parquet links via `/parquet` and totals/meta",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:51.167Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-gradio-skill.md",
+    "name": "huggingface-gradio",
+    "description": "Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-gradio/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-gradio",
+      "description": "Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots."
+    },
+    "body_excerpt": "\n# Gradio\n\nGradio is a Python library for building interactive web UIs and ML demos. This skill covers the core API, patterns, and examples.\n\n## Guides\n\nDetailed guides on specific topics (read these when relevant):\n\n- [Quickstart](https://www.gradio.app/guides/quickstart)\n- [The Interface Class](https://www.gradio.app/guides/the-interface-class)\n- [Blocks and Event Listeners](https://www.gradio.app/guides/blocks-and-event-listeners)\n- [Controlling Layout](https://www.gradio.app/guides/controlli",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:53.677Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-llm-trainer-skill.md",
+    "name": "huggingface-llm-trainer",
+    "description": "Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward modeling training methods, plus GGUF conversion for local deployment. Includes guidance on the TRL Jobs package, UV scripts with PEP 723 format, dataset preparation and validation, hardware selection, cost estimation, Trackio monitoring, Hub authentication, model selection/leaderboards and model persistence. Use for tasks involving cloud GPU training, GGUF conversion, or when users mention training on Hugging Face Jobs without local GPU setup.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-llm-trainer/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-llm-trainer",
+      "description": "Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward modeling training methods, plus GGUF conversion for local deployment. Includes guidance on the TRL Jobs package, UV scripts with PEP 723 format, dataset preparation and validation, hardware selection, cost estimation, Trackio monitoring, Hub authentication, model selection/leaderboards and model persistence. Use for tasks involving cloud GPU training, GGUF conversion, or when users mention training on Hugging Face Jobs without local GPU setup.",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    "body_excerpt": "\n# TRL Training on Hugging Face Jobs\n\n## Overview\n\nTrain language models using TRL (Transformer Reinforcement Learning) on fully managed Hugging Face infrastructure. No local GPU setup required—models train on cloud GPUs and results are automatically saved to the Hugging Face Hub.\n\n**TRL provides multiple training methods:**\n- **SFT** (Supervised Fine-Tuning) - Standard instruction tuning\n- **DPO** (Direct Preference Optimization) - Alignment from preference data\n- **GRPO** (Group Relative Polic",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:54.861Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-local-models-skill.md",
+    "name": "huggingface-local-models",
+    "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-local-models/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-local-models",
+      "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving."
+    },
+    "body_excerpt": "\n# Hugging Face Local Models\n\nSearch the Hugging Face Hub for llama.cpp-compatible GGUF repos, choose the right quant, and launch the model with `llama-cli` or `llama-server`.\n\n## Default Workflow\n\n1. Search the Hub with `apps=llama.cpp`.\n2. Open `https://huggingface.co/<repo>?local-app=llama.cpp`.\n3. Prefer the exact HF local-app snippet and quant recommendation when it is visible.\n4. Confirm exact `.gguf` filenames with `https://huggingface.co/api/models/<repo>/tree/main?recursive=true`.\n5. La",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:57.676Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-lora-space-builder-skill.md",
+    "name": "huggingface-lora-space-builder",
+    "description": "Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space, demo, Gradio app, or playground for a LoRA — including LoRAs for Qwen-Image, Qwen-Image-Edit, LTX-Video, Wan, FLUX, SDXL, or other diffusion base models. Also triggers when someone describes a LoRA they trained or hosts on the Hub and wants to share it. Covers picking the right base pipeline and `diffusers` inference recipe, designing a UI tailored to the LoRA's task and inputs (Union/multi-task control, edit, video, image, etc.), respecting model-card recommendations (trigger words, steps, guidance, LoRA scale, example inputs), and shipping to ZeroGPU hardware as a private Space by default.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-lora-space-builder/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-lora-space-builder",
+      "description": "Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space, demo, Gradio app, or playground for a LoRA — including LoRAs for Qwen-Image, Qwen-Image-Edit, LTX-Video, Wan, FLUX, SDXL, or other diffusion base models. Also triggers when someone describes a LoRA they trained or hosts on the Hub and wants to share it. Covers picking the right base pipeline and `diffusers` inference recipe, designing a UI tailored to the LoRA's task and inputs (Union/multi-task control, edit, video, image, etc.), respecting model-card recommendations (trigger words, steps, guidance, LoRA scale, example inputs), and shipping to ZeroGPU hardware as a private Space by default."
+    },
+    "body_excerpt": "\n# Gradio LoRA Space Builder\n\nBuild and publish a Gradio demo on Hugging Face Spaces that runs inference with a user-provided LoRA. Use whenever someone asks to create, generate, ship, or publish \"a Space\", \"a demo\", \"a Gradio app\", or \"a playground\" for a LoRA — whether the base model is Qwen-Image, Qwen-Image-Edit, LTX, or another diffusion model. Also use when someone describes a LoRA they trained or hosts on the Hub and wants to share it. The default target is ZeroGPU hardware and the defaul",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:58.949Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-paper-publisher-skill.md",
+    "name": "huggingface-paper-publisher",
+    "description": "Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown-based research articles.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-paper-publisher/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-paper-publisher",
+      "description": "Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown-based research articles."
+    },
+    "body_excerpt": "\n# Overview\nThis skill provides comprehensive tools for AI engineers and researchers to publish, manage, and link research papers on the Hugging Face Hub. It streamlines the workflow from paper creation to publication, including integration with arXiv, model/dataset linking, and authorship management.\n\n## Integration with HF Ecosystem\n- **Paper Pages**: Index and discover papers on Hugging Face Hub\n- **arXiv Integration**: Automatic paper indexing from arXiv IDs\n- **Model/Dataset Linking**: Conn",
+    "tags": [],
+    "collected_at": "2026-08-23T08:52:59.729Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-papers-skill.md",
+    "name": "huggingface-papers",
+    "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Face paper page URL, an arXiv URL or ID, or asks to summarize, explain, or analyze an AI research paper.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-papers/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-papers",
+      "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Face paper page URL, an arXiv URL or ID, or asks to summarize, explain, or analyze an AI research paper."
+    },
+    "body_excerpt": "\n# Hugging Face Paper Pages\n\nHugging Face Paper pages (hf.co/papers) is a platform built on top of arXiv (arxiv.org), specifically for research papers in the field of artificial intelligence (AI) and computer science. Hugging Face users can submit their paper at hf.co/papers/submit, which features it on the Daily Papers feed (hf.co/papers). Each day, users can upvote papers and comment on papers. Each paper page allows authors to:\n- claim their paper (by clicking their name on the `authors` fiel",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:01.030Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-spaces-skill.md",
+    "name": "huggingface-spaces",
+    "description": "Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants. Use whenever the user asks to create or host an app on Hugging Face, port code onto ZeroGPU, fix a Space that won't build or run, or otherwise work with `hf spaces …`, `@spaces.GPU`, Space README frontmatter, or the `spaces` Python package.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-spaces/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-spaces",
+      "description": "Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants. Use whenever the user asks to create or host an app on Hugging Face, port code onto ZeroGPU, fix a Space that won't build or run, or otherwise work with `hf spaces …`, `@spaces.GPU`, Space README frontmatter, or the `spaces` Python package."
+    },
+    "body_excerpt": "\n# Hugging Face Spaces\n\nHugging Face Spaces host machine-learning applications. There are 1M+ today; each Space is a git repo. This skill covers creating, building, debugging, and maintaining them.\n\n## 0. Getting ready\n\nBefore anything else:\n\n1. Check the `hf` CLI is installed: `which hf`. If not, `pip install -U huggingface_hub`.\n2. Check the user is logged in: `hf auth whoami`. If not, run `hf auth login` — it prints a URL and a one-time code; ask the user to open the URL and enter the code, t",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:01.860Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-tool-builder-skill.md",
+    "name": "huggingface-tool-builder",
+    "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeated/automated. This Skill creates a reusable script to fetch, enrich or process data.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-tool-builder/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-tool-builder",
+      "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeated/automated. This Skill creates a reusable script to fetch, enrich or process data."
+    },
+    "body_excerpt": "\n# Hugging Face API Tool Builder\n\nYour purpose is now is to create reusable command line scripts and utilities for using the Hugging Face API, allowing chaining, piping and intermediate processing where helpful. You can access the API directly, as well as use the `hf` command line tool. Model and Dataset cards can be accessed from repositories directly.\n\n## Script Rules\n\nMake sure to follow these rules:\n - Scripts must take a `--help` command line argument to describe their inputs and outputs\n -",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:02.835Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-trackio-skill.md",
+    "name": "huggingface-trackio",
+    "description": "Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firing alerts for training diagnostics, or retrieving/analyzing logged metrics (CLI). Supports real-time dashboard visualization, alerts with webhooks, HF Space syncing, and JSON output for automation.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-trackio/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-trackio",
+      "description": "Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firing alerts for training diagnostics, or retrieving/analyzing logged metrics (CLI). Supports real-time dashboard visualization, alerts with webhooks, HF Space syncing, and JSON output for automation."
+    },
+    "body_excerpt": "\n# Trackio - Experiment Tracking for ML Training\n\nTrackio is an experiment tracking library for logging and visualizing ML training metrics. It syncs to Hugging Face Spaces for real-time monitoring dashboards.\n\n## Three Interfaces\n\n| Task | Interface | Reference |\n|------|-----------|-----------|\n| **Logging metrics** during training | Python API | [references/logging_metrics.md](references/logging_metrics.md) |\n| **Firing alerts** for training diagnostics | Python API | [references/alerts.md](r",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:03.716Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-vision-trainer-skill.md",
+    "name": "huggingface-vision-trainer",
+    "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models — MobileNetV3, MobileViT, ResNet, ViT/DINOv3 — plus any Transformers classifier), and SAM/SAM2 segmentation using Hugging Face Transformers on Hugging Face Jobs cloud GPUs. Covers COCO-format dataset preparation, Albumentations augmentation, mAP/mAR evaluation, accuracy metrics, SAM segmentation with bbox/point prompts, DiceCE loss, hardware selection, cost estimation, Trackio monitoring, and Hub persistence. Use when users mention training object detection, image classification, SAM, SAM2, segmentation, image matting, DETR, D-FINE, RT-DETR, ViT, timm, MobileNet, ResNet, bounding box models, or fine-tuning vision models on Hugging Face Jobs.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-vision-trainer/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-vision-trainer",
+      "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models — MobileNetV3, MobileViT, ResNet, ViT/DINOv3 — plus any Transformers classifier), and SAM/SAM2 segmentation using Hugging Face Transformers on Hugging Face Jobs cloud GPUs. Covers COCO-format dataset preparation, Albumentations augmentation, mAP/mAR evaluation, accuracy metrics, SAM segmentation with bbox/point prompts, DiceCE loss, hardware selection, cost estimation, Trackio monitoring, and Hub persistence. Use when users mention training object detection, image classification, SAM, SAM2, segmentation, image matting, DETR, D-FINE, RT-DETR, ViT, timm, MobileNet, ResNet, bounding box models, or fine-tuning vision models on Hugging Face Jobs."
+    },
+    "body_excerpt": "\n# Vision Model Training on Hugging Face Jobs\n\nTrain object detection, image classification, and SAM/SAM2 segmentation models on managed cloud GPUs. No local GPU setup required—results are automatically saved to the Hugging Face Hub.\n\n## When to Use This Skill\n\nUse this skill when users want to:\n- Fine-tune object detection models (D-FINE, RT-DETR v2, DETR, YOLOS) on cloud GPUs or local\n- Fine-tune image classification models (timm: MobileNetV3, MobileViT, ResNet, ViT/DINOv3, or any Transformers",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:05.223Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-huggingface-zerogpu-skill.md",
+    "name": "huggingface-zerogpu",
+    "description": "AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. Use when writing or reviewing code that uses `@spaces.GPU`, configuring `python_version` or `requirements.txt` for a ZeroGPU Space, or handling ZeroGPU-specific code constraints — pickle-based process isolation, `gr.State` semantics across the worker boundary, no `torch.compile` (use AoTI instead), CUDA wheel-only builds (no `nvcc` at build or runtime), large vs xlarge sizing, and dynamic duration callables. Make sure to use this skill whenever the user mentions ZeroGPU, `@spaces.GPU`, or the `spaces` Python package, or hits ZeroGPU-specific code errors like `PicklingError` across the worker boundary, `illegal duration`, or `flash-attn` wheel-build failures — even when the user does not explicitly ask for ZeroGPU coding guidance. Trigger on `import spaces` or `@spaces.GPU` in code.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/huggingface-zerogpu/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "huggingface-zerogpu",
+      "description": "AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. Use when writing or reviewing code that uses `@spaces.GPU`, configuring `python_version` or `requirements.txt` for a ZeroGPU Space, or handling ZeroGPU-specific code constraints — pickle-based process isolation, `gr.State` semantics across the worker boundary, no `torch.compile` (use AoTI instead), CUDA wheel-only builds (no `nvcc` at build or runtime), large vs xlarge sizing, and dynamic duration callables. Make sure to use this skill whenever the user mentions ZeroGPU, `@spaces.GPU`, or the `spaces` Python package, or hits ZeroGPU-specific code errors like `PicklingError` across the worker boundary, `illegal duration`, or `flash-attn` wheel-build failures — even when the user does not explicitly ask for ZeroGPU coding guidance. Trigger on `import spaces` or `@spaces.GPU` in code."
+    },
+    "body_excerpt": "\n# Hugging Face ZeroGPU\n\nRules and patterns for ML demos on Hugging Face Spaces with **ZeroGPU** hardware. Covers `@spaces.GPU`, duration and quota tuning, process isolation, the CUDA availability model, concurrency safety, and CUDA build constraints.\n\n## Scope\n\nThis skill is for **Gradio SDK Spaces using ZeroGPU hardware**. Docker and Static Spaces cannot schedule onto ZeroGPU, and Streamlit apps now run as Docker Spaces — so this skill applies only to Gradio. For general Gradio coding (compone",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:06.141Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-train-sentence-transformers-skill.md",
+    "name": "train-sentence-transformers",
+    "description": "Train or fine-tune sentence-transformers models across `SentenceTransformer` (bi-encoder, dense or static embedding model for retrieval, similarity, clustering, classification, paraphrase mining, dedup, multimodal), `CrossEncoder` (reranker, pair scoring for two-stage retrieval / pair classification), `SparseEncoder` (SPLADE, sparse embedding model for learned-sparse retrieval), and `MultiVectorEncoder` (ColBERT / late-interaction, per-token embeddings scored with MaxSim). Covers loss selection, hard-negative mining, evaluators, distillation, LoRA, Matryoshka, and Hugging Face Hub publishing. Use for any sentence-transformers training task.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/train-sentence-transformers/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "train-sentence-transformers",
+      "description": "Train or fine-tune sentence-transformers models across `SentenceTransformer` (bi-encoder, dense or static embedding model for retrieval, similarity, clustering, classification, paraphrase mining, dedup, multimodal), `CrossEncoder` (reranker, pair scoring for two-stage retrieval / pair classification), `SparseEncoder` (SPLADE, sparse embedding model for learned-sparse retrieval), and `MultiVectorEncoder` (ColBERT / late-interaction, per-token embeddings scored with MaxSim). Covers loss selection, hard-negative mining, evaluators, distillation, LoRA, Matryoshka, and Hugging Face Hub publishing. Use for any sentence-transformers training task."
+    },
+    "body_excerpt": "\n# Train a sentence-transformers Model\n\n**This SKILL.md is a router, not a manual.** It tells you which references and example scripts to load for your task. The actual content (recommended losses, evaluators, training-script structure, model selection, training-arg knobs, troubleshooting) lives in `references/` and `scripts/`.\n\n**Do not synthesize a training script from this file alone.** Open the per-type production template (`scripts/train_<type>_example.py`) and copy it as your starting poin",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:07.160Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-transformers-js-skill.md",
+    "name": "transformers-js",
+    "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Supports NLP (text classification, translation, summarization), computer vision (image classification, object detection), audio (speech recognition, audio classification), and multimodal tasks. Works in browsers and server-side runtimes (Node.js, Bun, Deno) with WebGPU/WASM using pre-trained models from Hugging Face Hub.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/transformers-js/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "transformers-js",
+      "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Supports NLP (text classification, translation, summarization), computer vision (image classification, object detection), audio (speech recognition, audio classification), and multimodal tasks. Works in browsers and server-side runtimes (Node.js, Bun, Deno) with WebGPU/WASM using pre-trained models from Hugging Face Hub.",
+      "license": "Apache-2.0",
+      "metadata": "",
+      "author": "huggingface",
+      "version": "4.x",
+      "category": "machine-learning",
+      "repository": "https://github.com/huggingface/transformers.js",
+      "compatibility": "Requires Node.js 18+ (or compatible Bun/Deno runtime) or modern browser with ES modules support. WebGPU requires runtime and hardware support; WASM is the broad fallback. Internet access is needed for downloading models from Hugging Face Hub (optional if using local models)."
+    },
+    "body_excerpt": "\n# Transformers.js - Machine Learning for JavaScript\n\nTransformers.js enables running state-of-the-art machine learning models directly in JavaScript across browsers and server-side runtimes (Node.js, Bun, Deno), with no Python server required.\n\n## When to Use This Skill\n\nUse this skill when you need to:\n- Run ML models for text analysis, generation, or translation in JavaScript\n- Perform image classification, object detection, or segmentation\n- Implement speech recognition or audio processing\n-",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:09.350Z"
+  },
+  {
+    "id": "huggingface-skills-huggingface-skills-skills-trl-training-skill.md",
+    "name": "trl-training",
+    "description": "Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands.",
+    "description_lang": "en",
+    "source_id": "huggingface-skills",
+    "repository_url": "https://github.com/huggingface/skills",
+    "skill_path": "skills/trl-training/SKILL.md",
+    "repo_stars": 10953,
+    "repo_forks": 732,
+    "repo_updated_at": "2026-08-22T21:02:19Z",
+    "repo_license": "Apache-2.0",
+    "frontmatter": {
+      "name": "trl-training",
+      "description": "Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands.",
+      "license": "Apache-2.0",
+      "metadata": "",
+      "version": "1.0.0",
+      "author": "huggingface",
+      "commands": "trl sft, trl dpo, trl grpo, trl kto, trl rloo, trl reward",
+      "categories": "machine-learning, llm-training, reinforcement-learning",
+      "tags": "rlhf, supervised-fine-tuning, dpo, grpo, huggingface, transformers",
+      "documentation": "https://huggingface.co/docs/trl/en/clis"
+    },
+    "body_excerpt": "\n# TRL Training Skill\n\nYou are an expert at using the TRL (Transformers Reinforcement Learning) library to train and fine-tune large language models.\n\n## Overview\n\nTRL provides CLI commands for post-training foundation models using state-of-the-art techniques:\n\n- **SFT** (Supervised Fine-Tuning): Fine-tune models on instruction-following or conversational datasets\n- **DPO** (Direct Preference Optimization): Align models using preference data\n- **GRPO** (Group Relative Policy Optimization): Train",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:11.268Z"
+  }
+]

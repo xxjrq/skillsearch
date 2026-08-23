@@ -1,0 +1,464 @@
+[
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skill.md",
+    "name": "context-engineering-collection",
+    "description": "A comprehensive collection of Agent Skills for context engineering, harness engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, evaluating, or debugging agent systems that require effective context management and reliable operating loops.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "context-engineering-collection",
+      "description": "A comprehensive collection of Agent Skills for context engineering, harness engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, evaluating, or debugging agent systems that require effective context management and reliable operating loops."
+    },
+    "body_excerpt": "\n# Agent Skills for Context Engineering\n\nThis collection provides structured guidance for building production-grade AI agent systems through effective context engineering.\n\n## When to Activate\n\nActivate these skills when:\n- Building new agent systems from scratch\n- Optimizing existing agent performance\n- Debugging context-related failures\n- Designing multi-agent architectures\n- Creating or evaluating tools for agents\n- Implementing memory and persistence layers\n- Designing autonomous research or",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:15.757Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-examples-book-sft-pipeline-skill.md",
+    "name": "book-sft-pipeline",
+    "description": "This skill should be used for book-to-SFT pipelines: ePub extraction, literary segmentation, author-voice dataset construction, style-transfer training, LoRA workflows, and model evaluation for voice replication.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "examples/book-sft-pipeline/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "book-sft-pipeline",
+      "description": "This skill should be used for book-to-SFT pipelines: ePub extraction, literary segmentation, author-voice dataset construction, style-transfer training, LoRA workflows, and model evaluation for voice replication.",
+      "version": "2.0.0"
+    },
+    "body_excerpt": "\n# Book SFT Pipeline\n\nA complete system for converting books into SFT datasets and training style-transfer models. This skill teaches the pipeline from raw ePub to a model that writes in any author's voice.\n\n## When to Activate\n\nActivate this skill when:\n- Building fine-tuning datasets from literary works\n- Creating author-voice or style-transfer models\n- Preparing training data for Tinker or similar SFT platforms\n- Designing text segmentation pipelines for long-form content\n- Training small mod",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:17.325Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-examples-digital-brain-skill-skill.md",
+    "name": "digital-brain",
+    "description": "This skill should be used for personal operating-system workflows: content creation, voice consistency, relationship lookup, meeting preparation, weekly review, goal tracking, personal brand management, and network management.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "examples/digital-brain-skill/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "digital-brain",
+      "description": "This skill should be used for personal operating-system workflows: content creation, voice consistency, relationship lookup, meeting preparation, weekly review, goal tracking, personal brand management, and network management.",
+      "version": "1.0.0"
+    },
+    "body_excerpt": "\n# Digital Brain\n\nA structured personal operating system for managing digital presence, knowledge, relationships, and goals with AI assistance. Designed for founders building in public, content creators growing their audience, and tech-savvy professionals seeking AI-assisted personal management.\n\n**Important**: This skill uses progressive disclosure. Module-specific instructions are in each subdirectory's `.md` file. Only load what's needed for the current task.\n\n## When to Activate\n\nActivate th",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:18.007Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-examples-interleaved-thinking-skill.md",
+    "name": "reasoning-trace-optimizer",
+    "description": "Debug and optimize AI agents by analyzing reasoning traces, context degradation, tool confusion, instruction drift, repeated task failures, and performance regressions.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "examples/interleaved-thinking/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "reasoning-trace-optimizer",
+      "description": "Debug and optimize AI agents by analyzing reasoning traces, context degradation, tool confusion, instruction drift, repeated task failures, and performance regressions."
+    },
+    "body_excerpt": "\n# Reasoning Trace Optimizer\n\nDebug and optimize AI agents by analyzing their reasoning traces. This skill uses MiniMax M2.1's interleaved thinking to provide deep insight into agent decision-making and generate concrete improvements.\n\n## When to Activate\n\n- Agent reasoning traces need debugging, analysis, or prompt optimization\n- Agent task fails and user wants to understand why\n- User mentions \"context degradation\", \"tool confusion\", or \"instruction drift\"\n- Request to improve agent performanc",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:19.118Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-examples-interleaved-thinking-generated_skills-comprehensive-research-agent-skill.md",
+    "name": "comprehensive-research-agent",
+    "description": "Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "examples/interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "comprehensive-research-agent",
+      "description": "Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls"
+    },
+    "body_excerpt": "\n# Comprehensive Research Agent Best Practices\n\nThis skill addresses common failures in multi-step research tasks: unhandled tool errors, missing validation, opaque reasoning, and premature conclusions. It provides structured protocols for source validation, error recovery, and thinking transparency that significantly improves research quality and reliability.\n\n## When to Activate\n\n- Task involves web research with search, read_url, or fetch operations\n- Task requires gathering information from ",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:20.277Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-advanced-evaluation-skill.md",
+    "name": "advanced-evaluation",
+    "description": "This skill should be used for advanced LLM evaluation: LLM-as-judge systems, direct scoring, pairwise comparison, rubric calibration, evaluator bias mitigation, confidence scoring, and automated quality assessment.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/advanced-evaluation/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "advanced-evaluation",
+      "description": "This skill should be used for advanced LLM evaluation: LLM-as-judge systems, direct scoring, pairwise comparison, rubric calibration, evaluator bias mitigation, confidence scoring, and automated quality assessment."
+    },
+    "body_excerpt": "\n# Advanced Evaluation\n\nThis skill covers production-grade techniques for evaluating LLM outputs using LLMs as judges. It synthesizes research from academic papers, industry practices, and practical implementation experience into actionable patterns for building reliable evaluation systems.\n\n**Key insight**: LLM-as-a-Judge is not a single technique but a family of approaches, each suited to different evaluation contexts. Choosing the right approach and mitigating known biases is the core compete",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:22.071Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-bdi-mental-states-skill.md",
+    "name": "bdi-mental-states",
+    "description": "This skill should be used when modeling agent mental states with BDI concepts: beliefs, desires, intentions, RDF-to-belief transformations, rational agency traces, cognitive agents, BDI ontologies, and neuro-symbolic AI integration.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/bdi-mental-states/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "bdi-mental-states",
+      "description": "This skill should be used when modeling agent mental states with BDI concepts: beliefs, desires, intentions, RDF-to-belief transformations, rational agency traces, cognitive agents, BDI ontologies, and neuro-symbolic AI integration."
+    },
+    "body_excerpt": "\n# BDI Mental State Modeling\n\nTransform external RDF context into agent mental states (beliefs, desires, intentions) using formal BDI ontology patterns. This skill enables agents to reason about context through cognitive architecture, supporting deliberative reasoning, explainability, and semantic interoperability within multi-agent systems.\n\n## When to Activate\n\nActivate this skill when:\n- Processing external RDF context into agent beliefs about world states\n- Modeling rational agency with perc",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:23.113Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-context-compression-skill.md",
+    "name": "context-compression",
+    "description": "This skill should be used when long-running agent sessions need context compression, structured summarization, compaction, token-per-task optimization, or durable handoff summaries that preserve decisions, files, risks, and next actions.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/context-compression/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "context-compression",
+      "description": "This skill should be used when long-running agent sessions need context compression, structured summarization, compaction, token-per-task optimization, or durable handoff summaries that preserve decisions, files, risks, and next actions."
+    },
+    "body_excerpt": "\n# Context Compression Strategies\n\nWhen agent sessions generate millions of tokens of conversation history, compression becomes mandatory. The naive approach is aggressive compression to minimize tokens per request. The correct optimization target is tokens per task: total tokens consumed to complete a task, including re-fetching costs when compression loses critical information.\n\n## When to Activate\n\nActivate this skill when:\n- Agent sessions exceed context window limits\n- Codebases exceed cont",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:24.791Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-context-degradation-skill.md",
+    "name": "context-degradation",
+    "description": "This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning, context clash, context confusion, attention-pattern issues, and agent performance degradation caused by accumulated or conflicting context.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/context-degradation/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "context-degradation",
+      "description": "This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning, context clash, context confusion, attention-pattern issues, and agent performance degradation caused by accumulated or conflicting context."
+    },
+    "body_excerpt": "\n# Context Degradation Patterns\n\nDiagnose and fix context failures before they cascade. Context degradation is not binary — it is a continuum that manifests through five distinct, predictable patterns: lost-in-middle, poisoning, distraction, confusion, and clash. Each pattern has specific detection signals and mitigation strategies. Treat degradation as an engineering problem with measurable thresholds, not an unpredictable failure mode.\n\n## When to Activate\n\nActivate this skill when:\n- Agent pe",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:25.614Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-context-fundamentals-skill.md",
+    "name": "context-fundamentals",
+    "description": "This skill should be used to explain or reason about the foundational concepts of context engineering: what context is, the anatomy of a context window, how attention mechanics work, the U-shaped attention curve, why context quality matters more than quantity, and the mental models needed to interpret every other context-engineering decision. Use this for conceptual explanation, onboarding, and background reading. Route operational work to the specialized skills: debugging attention failures goes to context-degradation, token-efficiency work goes to context-optimization, conversation summarization goes to context-compression, and project-shape decisions go to project-development.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/context-fundamentals/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "context-fundamentals",
+      "description": "This skill should be used to explain or reason about the foundational concepts of context engineering: what context is, the anatomy of a context window, how attention mechanics work, the U-shaped attention curve, why context quality matters more than quantity, and the mental models needed to interpret every other context-engineering decision. Use this for conceptual explanation, onboarding, and background reading. Route operational work to the specialized skills: debugging attention failures goes to context-degradation, token-efficiency work goes to context-optimization, conversation summarization goes to context-compression, and project-shape decisions go to project-development."
+    },
+    "body_excerpt": "\n# Context Engineering Fundamentals\n\nContext is the complete state available to a language model at inference time: system instructions, tool definitions, retrieved documents, message history, and tool outputs. Context engineering is the discipline of curating the smallest high-signal token set that maximizes the likelihood of desired outcomes.\n\nThis skill is the conceptual foundation that every other skill in the collection builds on. It explains what context is, how attention mechanics work, w",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:26.849Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-context-optimization-skill.md",
+    "name": "context-optimization",
+    "description": "This skill should be used for improving context efficiency: context budgeting, observation masking, prefix or KV-cache strategy, partitioning, token-cost reduction, retrieval scoping, and extending effective context capacity without lowering answer quality.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/context-optimization/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "context-optimization",
+      "description": "This skill should be used for improving context efficiency: context budgeting, observation masking, prefix or KV-cache strategy, partitioning, token-cost reduction, retrieval scoping, and extending effective context capacity without lowering answer quality."
+    },
+    "body_excerpt": "\n# Context Optimization Techniques\n\nContext optimization extends the effective capacity of limited context windows through strategic compression, masking, caching, and partitioning. Effective optimization increases useful capacity without requiring larger models or longer windows — but only when applied with measurement discipline. The techniques below are ordered by impact and risk.\n\n## When to Activate\n\nActivate this skill when:\n- Context budgets or token costs constrain task complexity\n- Obse",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:27.953Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-evaluation-skill.md",
+    "name": "evaluation",
+    "description": "This skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimensional rubrics, quality gates, production monitoring, baseline comparison, and outcome measurement for agent pipelines.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/evaluation/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "evaluation",
+      "description": "This skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimensional rubrics, quality gates, production monitoring, baseline comparison, and outcome measurement for agent pipelines."
+    },
+    "body_excerpt": "\n# Evaluation Methods for Agent Systems\n\nEvaluate agent systems differently from traditional software because agents make dynamic decisions, are non-deterministic between runs, and often lack single correct answers. Build evaluation frameworks that account for these characteristics, provide actionable feedback, catch regressions, and validate that context engineering choices achieve intended effects.\n\n## When to Activate\n\nActivate this skill when:\n- Testing agent performance systematically\n- Val",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:28.956Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-filesystem-context-skill.md",
+    "name": "filesystem-context",
+    "description": "This skill should be used when agent work needs file-backed context: durable scratchpads, tool-output offloading, just-in-time discovery, cross-agent handoff files, filesystem memory, or cleanup policies for context stored outside the prompt.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/filesystem-context/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "filesystem-context",
+      "description": "This skill should be used when agent work needs file-backed context: durable scratchpads, tool-output offloading, just-in-time discovery, cross-agent handoff files, filesystem memory, or cleanup policies for context stored outside the prompt."
+    },
+    "body_excerpt": "\n# Filesystem-Based Context Engineering\n\nUse the filesystem as the primary overflow layer for agent context because context windows are limited while tasks often require more information than fits in a single window. Files let agents store, retrieve, and update an effectively unlimited amount of context through a single interface.\n\nPrefer dynamic context discovery -- pulling relevant context on demand -- over static inclusion, because static context consumes tokens regardless of relevance and cr",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:29.712Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-harness-engineering-skill.md",
+    "name": "harness-engineering",
+    "description": "This skill should be used when designing autonomous agent harnesses: research loops, evaluation scaffolds, locked and editable surfaces, durable logs, novelty gates, pruning, rollback, PR preparation, and human approval boundaries.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/harness-engineering/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "harness-engineering",
+      "description": "This skill should be used when designing autonomous agent harnesses: research loops, evaluation scaffolds, locked and editable surfaces, durable logs, novelty gates, pruning, rollback, PR preparation, and human approval boundaries."
+    },
+    "body_excerpt": "\n# Harness Engineering\n\nHarness engineering designs the control system around an agent: what it may edit, how it receives feedback, where it writes state, how failures recover, and who can approve irreversible actions. The harness is the difference between a helpful agent session and an autonomous loop that can run for days without corrupting its objective.\n\n## When to Activate\n\nActivate this skill when:\n\n- Building autonomous research or experimentation loops\n- Designing an agent environment wi",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:30.839Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-hosted-agents-skill.md",
+    "name": "hosted-agents",
+    "description": "This skill should be used when designing hosted or background agent infrastructure: sandboxed execution, remote coding environments, warm pools, session persistence, multiplayer collaboration, self-spawning agents, or Modal-style sandboxes.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/hosted-agents/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "hosted-agents",
+      "description": "This skill should be used when designing hosted or background agent infrastructure: sandboxed execution, remote coding environments, warm pools, session persistence, multiplayer collaboration, self-spawning agents, or Modal-style sandboxes."
+    },
+    "body_excerpt": "\n# Hosted Agent Infrastructure\n\nHosted agents run in remote sandboxed environments rather than on local machines. When designed well, they provide unlimited concurrency, consistent execution environments, and multiplayer collaboration. The critical insight is that session speed should be limited only by model provider time-to-first-token, with all infrastructure setup completed before the user starts their session.\n\n## When to Activate\n\nActivate this skill when:\n- Building background coding agen",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:32.180Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-latent-briefing-skill.md",
+    "name": "latent-briefing",
+    "description": "This skill should be used when the user asks to \\\"share memory between agents\\\", \\\"KV cache compaction for multi-agent\\\", \\\"orchestrator worker context\\\", \\\"latent briefing\\\", \\\"reduce worker tokens\\\", \\\"cross-agent memory without summarization\\\", or discusses Attention Matching compaction, recursive language models with workers, or token explosion in hierarchical agents.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/latent-briefing/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "latent-briefing",
+      "description": "This skill should be used when the user asks to \\\"share memory between agents\\\", \\\"KV cache compaction for multi-agent\\\", \\\"orchestrator worker context\\\", \\\"latent briefing\\\", \\\"reduce worker tokens\\\", \\\"cross-agent memory without summarization\\\", or discusses Attention Matching compaction, recursive language models with workers, or token explosion in hierarchical agents."
+    },
+    "body_excerpt": "\n# Latent Briefing and KV Cache Memory Sharing\n\nHierarchical multi-agent systems often pay for the same context twice. The orchestrator accumulates a long reasoning trajectory, but each worker usually receives only a narrow text handoff such as a subtask prompt plus raw document slices. Passing the full trajectory fixes coverage but drives token cost up on every worker call. Summarization introduces latency and information loss. Retrieval helps with document access but does not preserve the orch",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:33.086Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-long-horizon-prompting-skill.md",
+    "name": "long-horizon-prompting",
+    "description": "This skill should be used when writing, enhancing, or evaluating the launch prompt for a long-running autonomous agent or a parallel multi-agent orchestration attacking a hard problem: pseudo-formal task briefs that define terms and an exact success predicate linguistically, enumerate non-counting outcomes, set persistence rules with explicit stop and return conditions and effort floors, manage a diverse portfolio of parallel approaches with an approach registry and blocked-route bookkeeping, and gate the return on adversarial audit. Route agent topology and coordination protocols to multi-agent-patterns, runtime control surfaces and loop governance to harness-engineering, evaluator and quality-gate construction to evaluation, judge design to advanced-evaluation, and compaction or memory mechanics to context-compression and memory-systems.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/long-horizon-prompting/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "long-horizon-prompting",
+      "description": "This skill should be used when writing, enhancing, or evaluating the launch prompt for a long-running autonomous agent or a parallel multi-agent orchestration attacking a hard problem: pseudo-formal task briefs that define terms and an exact success predicate linguistically, enumerate non-counting outcomes, set persistence rules with explicit stop and return conditions and effort floors, manage a diverse portfolio of parallel approaches with an approach registry and blocked-route bookkeeping, and gate the return on adversarial audit. Route agent topology and coordination protocols to multi-agent-patterns, runtime control surfaces and loop governance to harness-engineering, evaluator and quality-gate construction to evaluation, judge design to advanced-evaluation, and compaction or memory mechanics to context-compression and memory-systems."
+    },
+    "body_excerpt": "\n# Long-Horizon Prompting\n\nThis skill covers the design of the prompt that launches an agent expected to work autonomously for hours or days, alone or as an orchestrator managing many parallel workers. The central technique is the pseudo-formal task brief: a specification written with the rigor of formal verification but expressed linguistically, because most hard problems have no machine-checkable success condition. The exemplar is the published prompt behind GPT-5.6 Sol Ultra's candidate proof",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:34.563Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-memory-systems-skill.md",
+    "name": "memory-systems",
+    "description": "This skill should be used for persistent semantic memory in agent systems: cross-session knowledge retention, entity tracking, temporal validity, graph or vector retrieval, memory consolidation, and memory benchmark selection. Route file-backed scratchpads to filesystem-context, handoff summaries to context-compression, and token-efficiency tactics to context-optimization.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/memory-systems/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "memory-systems",
+      "description": "This skill should be used for persistent semantic memory in agent systems: cross-session knowledge retention, entity tracking, temporal validity, graph or vector retrieval, memory consolidation, and memory benchmark selection. Route file-backed scratchpads to filesystem-context, handoff summaries to context-compression, and token-efficiency tactics to context-optimization."
+    },
+    "body_excerpt": "\n# Memory System Design\n\nMemory provides the persistence layer that allows agents to maintain continuity across sessions and reason over accumulated knowledge. Simple agents rely entirely on context for memory, losing all state when sessions end. Sophisticated agents implement layered memory architectures that balance immediate context needs with long-term knowledge retention. The evolution from vector stores to knowledge graphs to temporal knowledge graphs represents increasing investment in st",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:35.493Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-multi-agent-patterns-skill.md",
+    "name": "multi-agent-patterns",
+    "description": "This skill should be used when designing multi-agent systems that need context isolation, supervisor or swarm coordination, explicit handoffs, parallel execution, or a decision on whether multiple agents are justified.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/multi-agent-patterns/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "multi-agent-patterns",
+      "description": "This skill should be used when designing multi-agent systems that need context isolation, supervisor or swarm coordination, explicit handoffs, parallel execution, or a decision on whether multiple agents are justified."
+    },
+    "body_excerpt": "\n# Multi-Agent Architecture Patterns\n\nMulti-agent architectures distribute work across multiple language model instances, each with its own context window. When designed well, this distribution enables capabilities beyond single-agent limits. When designed poorly, it introduces coordination overhead that negates benefits. The critical insight is that sub-agents exist primarily to isolate context, not to anthropomorphize role division.\n\n## When to Activate\n\nActivate this skill when:\n- Single-agen",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:36.440Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-project-development-skill.md",
+    "name": "project-development",
+    "description": "This skill should be used for project-level decisions about LLM-powered systems: whether an LLM is the right primitive for the task at hand, the shape of a multi-stage batch or agent pipeline, token and cost estimation, choosing between single-agent and multi-agent at the project level, structured output design for downstream parsing, and structuring agent-assisted iteration. Use this when the unit of work is a whole project or a multi-stage pipeline. Route individual tool design to tool-design and individual skill-loading or context-budget tactics to context-optimization.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/project-development/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "project-development",
+      "description": "This skill should be used for project-level decisions about LLM-powered systems: whether an LLM is the right primitive for the task at hand, the shape of a multi-stage batch or agent pipeline, token and cost estimation, choosing between single-agent and multi-agent at the project level, structured output design for downstream parsing, and structuring agent-assisted iteration. Use this when the unit of work is a whole project or a multi-stage pipeline. Route individual tool design to tool-design and individual skill-loading or context-budget tactics to context-optimization."
+    },
+    "body_excerpt": "\n# Project Development Methodology\n\nThis skill covers the principles for identifying tasks suited to LLM processing, designing effective project architectures, and iterating rapidly using agent-assisted development. The methodology applies whether building a batch processing pipeline, a multi-agent research system, or an interactive agent application.\n\nThe unit of work for this skill is the whole project or a multi-stage pipeline. Individual tool design (descriptions, schemas, error messages) be",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:38.578Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-self-improvement-loops-skill.md",
+    "name": "self-improvement-loops",
+    "description": "This skill should be used when the harness, scaffold, workflow, or optimizer itself is the optimization target: recursive self-improvement (RSI) loops, meta-harnesses, self-improving harnesses that mine their own failures and propose bounded edits, evolutionary or population-based search over agent scaffolds, acceptance gates for self-modifying systems, and agentic context evolution where the mechanism that produces context is versioned and evolved. Route governance of a single autonomous loop (locked surfaces, durable logs, rollback, novelty gates, approval boundaries) to harness-engineering, measurement and quality-gate design to evaluation, judge design to advanced-evaluation, and remote sandbox infrastructure to hosted-agents.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/self-improvement-loops/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "self-improvement-loops",
+      "description": "This skill should be used when the harness, scaffold, workflow, or optimizer itself is the optimization target: recursive self-improvement (RSI) loops, meta-harnesses, self-improving harnesses that mine their own failures and propose bounded edits, evolutionary or population-based search over agent scaffolds, acceptance gates for self-modifying systems, and agentic context evolution where the mechanism that produces context is versioned and evolved. Route governance of a single autonomous loop (locked surfaces, durable logs, rollback, novelty gates, approval boundaries) to harness-engineering, measurement and quality-gate design to evaluation, judge design to advanced-evaluation, and remote sandbox infrastructure to hosted-agents."
+    },
+    "body_excerpt": "\n# Self-Improvement Loops\n\nThis skill covers systems where the harness is the artifact being optimized: an agent mines its own failures and edits its own scaffold, a meta-agent searches over harness code, a population of workflow candidates evolves against an evaluator, or the mechanism that produces context is itself versioned and improved. The design question shifts from \"how do I control one loop\" (harness-engineering) to \"how do I let a loop rewrite parts of itself without corrupting the sig",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:39.664Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-skills-tool-design-skill.md",
+    "name": "tool-design",
+    "description": "This skill should be used for the tool-interface layer of an agent system specifically: writing tool descriptions agents can route on, designing tool schemas and response formats, naming conventions, actionable error recovery messages, MCP server design, tool-set consolidation, and deciding when to add or remove an individual tool. Use this when the unit of work is a single tool or a set of tools. Route project-shape, pipeline architecture, and task-model-fit decisions to project-development; route deciding whether to introduce sub-agents to multi-agent-patterns.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "skills/tool-design/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "tool-design",
+      "description": "This skill should be used for the tool-interface layer of an agent system specifically: writing tool descriptions agents can route on, designing tool schemas and response formats, naming conventions, actionable error recovery messages, MCP server design, tool-set consolidation, and deciding when to add or remove an individual tool. Use this when the unit of work is a single tool or a set of tools. Route project-shape, pipeline architecture, and task-model-fit decisions to project-development; route deciding whether to introduce sub-agents to multi-agent-patterns."
+    },
+    "body_excerpt": "\n# Tool Design for Agents\n\nDesign every tool as a contract between a deterministic system and a non-deterministic agent. Unlike human-facing APIs, agent-facing tools must make the contract unambiguous through the description alone: agents infer intent from descriptions and generate calls that must match expected formats. Every ambiguity becomes a potential failure mode that no amount of prompt engineering can fix.\n\nThe unit of work for this skill is a single tool or a tool catalog. Project-shape",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:41.948Z"
+  },
+  {
+    "id": "agent-skills-context-engineering-muratcankoylan-agent-skills-for-context-engineering-template-skill.md",
+    "name": "skill-template",
+    "description": "Template for creating new Agent Skills for context engineering. Use this template when adding new skills to the collection.",
+    "description_lang": "en",
+    "source_id": "agent-skills-context-engineering",
+    "repository_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "skill_path": "template/SKILL.md",
+    "repo_stars": 17804,
+    "repo_forks": 1472,
+    "repo_updated_at": "2026-08-23T03:32:16Z",
+    "repo_license": "MIT",
+    "frontmatter": {
+      "name": "skill-template",
+      "description": "Template for creating new Agent Skills for context engineering. Use this template when adding new skills to the collection."
+    },
+    "body_excerpt": "\n# Skill Name\n\nProvide a clear, concise description of what this skill covers and when to use it. This description appears in skill discovery and should help agents (and humans) determine when this skill is relevant.\n\n**Important**: Keep the total SKILL.md body under 500 lines for optimal performance. Move detailed reference material to separate files in the `references/` directory.\n\nEvery skill body must make its ownership boundary explicit. The description and `When to Activate` section should",
+    "tags": [],
+    "collected_at": "2026-08-23T08:53:42.678Z"
+  }
+]

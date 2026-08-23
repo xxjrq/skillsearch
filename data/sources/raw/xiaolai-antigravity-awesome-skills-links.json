@@ -1,0 +1,614 @@
+{
+  "source_repo": "xiaolai/antigravity-awesome-skills",
+  "parsed_at": "2026-08-23T08:55:35.616Z",
+  "total_links": 192,
+  "repo_links": 101,
+  "links": [
+    {
+      "name": "Star the repo",
+      "url": "https://github.com/sickn33/antigravity-awesome-skills/stargazers",
+      "description": "",
+      "repo": "sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "",
+      "repo": "anthropics/skills"
+    },
+    {
+      "name": "anthropics/claude-cookbooks",
+      "url": "https://github.com/anthropics/claude-cookbooks",
+      "description": "",
+      "repo": "anthropics/claude-cookbooks"
+    },
+    {
+      "name": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "description": "",
+      "repo": "remotion-dev/skills"
+    },
+    {
+      "name": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "description": "",
+      "repo": "vercel-labs/agent-skills"
+    },
+    {
+      "name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "",
+      "repo": "openai/skills"
+    },
+    {
+      "name": "supabase/agent-skills",
+      "url": "https://github.com/supabase/agent-skills",
+      "description": "",
+      "repo": "supabase/agent-skills"
+    },
+    {
+      "name": "microsoft/skills",
+      "url": "https://github.com/microsoft/skills",
+      "description": "",
+      "repo": "microsoft/skills"
+    },
+    {
+      "name": "MiniMax-AI/cli",
+      "url": "https://github.com/MiniMax-AI/cli",
+      "description": "",
+      "repo": "MiniMax-AI/cli"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "",
+      "repo": "google-gemini/gemini-skills"
+    },
+    {
+      "name": "apify/agent-skills",
+      "url": "https://github.com/apify/agent-skills",
+      "description": "",
+      "repo": "apify/agent-skills"
+    },
+    {
+      "name": "expo/skills",
+      "url": "https://github.com/expo/skills",
+      "description": "",
+      "repo": "expo/skills"
+    },
+    {
+      "name": "huggingface/skills",
+      "url": "https://github.com/huggingface/skills",
+      "description": "",
+      "repo": "huggingface/skills"
+    },
+    {
+      "name": "neondatabase/agent-skills",
+      "url": "https://github.com/neondatabase/agent-skills",
+      "description": "",
+      "repo": "neondatabase/agent-skills"
+    },
+    {
+      "name": "scopeblind/scopeblind-gateway",
+      "url": "https://github.com/scopeblind/scopeblind-gateway",
+      "description": "",
+      "repo": "scopeblind/scopeblind-gateway"
+    },
+    {
+      "name": "monte-carlo-data/mc-agent-toolkit",
+      "url": "https://github.com/monte-carlo-data/mc-agent-toolkit",
+      "description": "",
+      "repo": "monte-carlo-data/mc-agent-toolkit"
+    },
+    {
+      "name": "openclaw/skills",
+      "url": "https://github.com/openclaw/skills",
+      "description": "",
+      "repo": "openclaw/skills"
+    },
+    {
+      "name": "umutbozdag/agent-skills-manager",
+      "url": "https://github.com/umutbozdag/agent-skills-manager",
+      "description": "",
+      "repo": "umutbozdag/agent-skills-manager"
+    },
+    {
+      "name": "pumanitro/global-chat",
+      "url": "https://github.com/pumanitro/global-chat",
+      "description": "",
+      "repo": "pumanitro/global-chat"
+    },
+    {
+      "name": "bitjaru/styleseed",
+      "url": "https://github.com/bitjaru/styleseed",
+      "description": "",
+      "repo": "bitjaru/styleseed"
+    },
+    {
+      "name": "milkomida77/guardian-agent-prompts",
+      "url": "https://github.com/milkomida77/guardian-agent-prompts",
+      "description": "",
+      "repo": "milkomida77/guardian-agent-prompts"
+    },
+    {
+      "name": "Elkidogz/technical-change-skill",
+      "url": "https://github.com/Elkidogz/technical-change-skill",
+      "description": "",
+      "repo": "Elkidogz/technical-change-skill"
+    },
+    {
+      "name": "rmyndharis/antigravity-skills",
+      "url": "https://github.com/rmyndharis/antigravity-skills",
+      "description": "",
+      "repo": "rmyndharis/antigravity-skills"
+    },
+    {
+      "name": "amartelr/antigravity-workspace-manager",
+      "url": "https://github.com/amartelr/antigravity-workspace-manager",
+      "description": "",
+      "repo": "amartelr/antigravity-workspace-manager"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "",
+      "repo": "obra/superpowers"
+    },
+    {
+      "name": "guanyang/antigravity-skills",
+      "url": "https://github.com/guanyang/antigravity-skills",
+      "description": "",
+      "repo": "guanyang/antigravity-skills"
+    },
+    {
+      "name": "diet103/claude-code-infrastructure-showcase",
+      "url": "https://github.com/diet103/claude-code-infrastructure-showcase",
+      "description": "",
+      "repo": "diet103/claude-code-infrastructure-showcase"
+    },
+    {
+      "name": "ChrisWiles/claude-code-showcase",
+      "url": "https://github.com/ChrisWiles/claude-code-showcase",
+      "description": "",
+      "repo": "ChrisWiles/claude-code-showcase"
+    },
+    {
+      "name": "travisvn/awesome-claude-skills",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "description": "",
+      "repo": "travisvn/awesome-claude-skills"
+    },
+    {
+      "name": "Dimillian/Skills",
+      "url": "https://github.com/Dimillian/Skills",
+      "description": "",
+      "repo": "Dimillian/Skills"
+    },
+    {
+      "name": "zebbern/claude-code-guide",
+      "url": "https://github.com/zebbern/claude-code-guide",
+      "description": "",
+      "repo": "zebbern/claude-code-guide"
+    },
+    {
+      "name": "alirezarezvani/claude-skills",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "description": "",
+      "repo": "alirezarezvani/claude-skills"
+    },
+    {
+      "name": "karanb192/awesome-claude-skills",
+      "url": "https://github.com/karanb192/awesome-claude-skills",
+      "description": "",
+      "repo": "karanb192/awesome-claude-skills"
+    },
+    {
+      "name": "VoltAgent/awesome-agent-skills",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "description": "",
+      "repo": "VoltAgent/awesome-agent-skills"
+    },
+    {
+      "name": "zircote/.claude",
+      "url": "https://github.com/zircote/.claude",
+      "description": "",
+      "repo": "zircote/.claude"
+    },
+    {
+      "name": "vibeforge1111/vibeship-spawner-skills",
+      "url": "https://github.com/vibeforge1111/vibeship-spawner-skills",
+      "description": "",
+      "repo": "vibeforge1111/vibeship-spawner-skills"
+    },
+    {
+      "name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "",
+      "repo": "coreyhaines31/marketingskills"
+    },
+    {
+      "name": "AgriciDaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "description": "",
+      "repo": "AgriciDaniel/claude-seo"
+    },
+    {
+      "name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "",
+      "repo": "Leonxlnx/taste-skill"
+    },
+    {
+      "name": "mrprewsh/seo-aeo-engine",
+      "url": "https://github.com/mrprewsh/seo-aeo-engine",
+      "description": "",
+      "repo": "mrprewsh/seo-aeo-engine"
+    },
+    {
+      "name": "jonathimer/devmarketing-skills",
+      "url": "https://github.com/jonathimer/devmarketing-skills",
+      "description": "",
+      "repo": "jonathimer/devmarketing-skills"
+    },
+    {
+      "name": "kepano/obsidian-skills",
+      "url": "https://github.com/kepano/obsidian-skills",
+      "description": "",
+      "repo": "kepano/obsidian-skills"
+    },
+    {
+      "name": "lewiswigmore/agent-skills",
+      "url": "https://github.com/lewiswigmore/agent-skills",
+      "description": "",
+      "repo": "lewiswigmore/agent-skills"
+    },
+    {
+      "name": "Silverov/yandex-direct-skill",
+      "url": "https://github.com/Silverov/yandex-direct-skill",
+      "description": "",
+      "repo": "Silverov/yandex-direct-skill"
+    },
+    {
+      "name": "vudovn/antigravity-kit",
+      "url": "https://github.com/vudovn/antigravity-kit",
+      "description": "",
+      "repo": "vudovn/antigravity-kit"
+    },
+    {
+      "name": "affaan-m/everything-claude-code",
+      "url": "https://github.com/affaan-m/everything-claude-code",
+      "description": "",
+      "repo": "affaan-m/everything-claude-code"
+    },
+    {
+      "name": "whatiskadudoing/fp-ts-skills",
+      "url": "https://github.com/whatiskadudoing/fp-ts-skills",
+      "description": "",
+      "repo": "whatiskadudoing/fp-ts-skills"
+    },
+    {
+      "name": "warmskull/idea-darwin",
+      "url": "https://github.com/warmskull/idea-darwin",
+      "description": "",
+      "repo": "warmskull/idea-darwin"
+    },
+    {
+      "name": "Slashworks-biz/idea-os",
+      "url": "https://github.com/Slashworks-biz/idea-os",
+      "description": "",
+      "repo": "Slashworks-biz/idea-os"
+    },
+    {
+      "name": "webzler/agentMemory",
+      "url": "https://github.com/webzler/agentMemory",
+      "description": "",
+      "repo": "webzler/agentMemory"
+    },
+    {
+      "name": "rafsilva85/credit-optimizer-v5",
+      "url": "https://github.com/rafsilva85/credit-optimizer-v5",
+      "description": "",
+      "repo": "rafsilva85/credit-optimizer-v5"
+    },
+    {
+      "name": "Wittlesus/cursorrules-pro",
+      "url": "https://github.com/Wittlesus/cursorrules-pro",
+      "description": "",
+      "repo": "Wittlesus/cursorrules-pro"
+    },
+    {
+      "name": "nedcodes-ok/rule-porter",
+      "url": "https://github.com/nedcodes-ok/rule-porter",
+      "description": "",
+      "repo": "nedcodes-ok/rule-porter"
+    },
+    {
+      "name": "SSOJet/skills",
+      "url": "https://github.com/ssojet/skills",
+      "description": "",
+      "repo": "ssojet/skills"
+    },
+    {
+      "name": "MojoAuth/skills",
+      "url": "https://github.com/MojoAuth/skills",
+      "description": "",
+      "repo": "MojoAuth/skills"
+    },
+    {
+      "name": "Xquik-dev/x-twitter-scraper",
+      "url": "https://github.com/Xquik-dev/x-twitter-scraper",
+      "description": "",
+      "repo": "Xquik-dev/x-twitter-scraper"
+    },
+    {
+      "name": "connerlambden/helium-mcp",
+      "url": "https://github.com/connerlambden/helium-mcp",
+      "description": "",
+      "repo": "connerlambden/helium-mcp"
+    },
+    {
+      "name": "shmlkv/dna-claude-analysis",
+      "url": "https://github.com/shmlkv/dna-claude-analysis",
+      "description": "",
+      "repo": "shmlkv/dna-claude-analysis"
+    },
+    {
+      "name": "AlmogBaku/debug-skill",
+      "url": "https://github.com/AlmogBaku/debug-skill",
+      "description": "",
+      "repo": "AlmogBaku/debug-skill"
+    },
+    {
+      "name": "uberSKILLS",
+      "url": "https://github.com/uberskillsdev/uberSKILLS",
+      "description": "",
+      "repo": "uberskillsdev/uberSKILLS"
+    },
+    {
+      "name": "christopherlhammer11-ai/tool-use-guardian",
+      "url": "https://github.com/christopherlhammer11-ai/tool-use-guardian",
+      "description": "",
+      "repo": "christopherlhammer11-ai/tool-use-guardian"
+    },
+    {
+      "name": "christopherlhammer11-ai/recallmax",
+      "url": "https://github.com/christopherlhammer11-ai/recallmax",
+      "description": "",
+      "repo": "christopherlhammer11-ai/recallmax"
+    },
+    {
+      "name": "tsilverberg/webapp-uat",
+      "url": "https://github.com/tsilverberg/webapp-uat",
+      "description": "",
+      "repo": "tsilverberg/webapp-uat"
+    },
+    {
+      "name": "Wolfe-Jam/faf-skills",
+      "url": "https://github.com/Wolfe-Jam/faf-skills",
+      "description": "",
+      "repo": "Wolfe-Jam/faf-skills"
+    },
+    {
+      "name": "fullstackcrew-alpha/privacy-mask",
+      "url": "https://github.com/fullstackcrew-alpha/privacy-mask",
+      "description": "",
+      "repo": "fullstackcrew-alpha/privacy-mask"
+    },
+    {
+      "name": "AvdLee/SwiftUI-Agent-Skill",
+      "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
+      "description": "",
+      "repo": "AvdLee/SwiftUI-Agent-Skill"
+    },
+    {
+      "name": "CloudAI-X/threejs-skills",
+      "url": "https://github.com/CloudAI-X/threejs-skills",
+      "description": "",
+      "repo": "CloudAI-X/threejs-skills"
+    },
+    {
+      "name": "K-Dense-AI/claude-scientific-skills",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills",
+      "description": "",
+      "repo": "K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "NotMyself/claude-win11-speckit-update-skill",
+      "url": "https://github.com/NotMyself/claude-win11-speckit-update-skill",
+      "description": "",
+      "repo": "NotMyself/claude-win11-speckit-update-skill"
+    },
+    {
+      "name": "SHADOWPR0/beautiful_prose",
+      "url": "https://github.com/SHADOWPR0/beautiful_prose",
+      "description": "",
+      "repo": "SHADOWPR0/beautiful_prose"
+    },
+    {
+      "name": "SHADOWPR0/security-bluebook-builder",
+      "url": "https://github.com/SHADOWPR0/security-bluebook-builder",
+      "description": "",
+      "repo": "SHADOWPR0/security-bluebook-builder"
+    },
+    {
+      "name": "SeanZoR/claude-speed-reader",
+      "url": "https://github.com/SeanZoR/claude-speed-reader",
+      "description": "",
+      "repo": "SeanZoR/claude-speed-reader"
+    },
+    {
+      "name": "Shpigford/skills",
+      "url": "https://github.com/Shpigford/skills",
+      "description": "",
+      "repo": "Shpigford/skills"
+    },
+    {
+      "name": "ZhangHanDong/makepad-skills",
+      "url": "https://github.com/ZhangHanDong/makepad-skills",
+      "description": "",
+      "repo": "ZhangHanDong/makepad-skills"
+    },
+    {
+      "name": "czlonkowski/n8n-skills",
+      "url": "https://github.com/czlonkowski/n8n-skills",
+      "description": "",
+      "repo": "czlonkowski/n8n-skills"
+    },
+    {
+      "name": "frmoretto/clarity-gate",
+      "url": "https://github.com/frmoretto/clarity-gate",
+      "description": "",
+      "repo": "frmoretto/clarity-gate"
+    },
+    {
+      "name": "fruitwyatt/puzzle-activity-planner",
+      "url": "https://github.com/fruitwyatt/puzzle-activity-planner",
+      "description": "",
+      "repo": "fruitwyatt/puzzle-activity-planner"
+    },
+    {
+      "name": "gokapso/agent-skills",
+      "url": "https://github.com/gokapso/agent-skills",
+      "description": "",
+      "repo": "gokapso/agent-skills"
+    },
+    {
+      "name": "huifer/WellAlly-health",
+      "url": "https://github.com/huifer/WellAlly-health",
+      "description": "",
+      "repo": "huifer/WellAlly-health"
+    },
+    {
+      "name": "ibelick/ui-skills",
+      "url": "https://github.com/ibelick/ui-skills",
+      "description": "",
+      "repo": "ibelick/ui-skills"
+    },
+    {
+      "name": "jackjin1997/ClawForge",
+      "url": "https://github.com/jackjin1997/ClawForge",
+      "description": "",
+      "repo": "jackjin1997/ClawForge"
+    },
+    {
+      "name": "jthack/ffuf_claude_skill",
+      "url": "https://github.com/jthack/ffuf_claude_skill",
+      "description": "",
+      "repo": "jthack/ffuf_claude_skill"
+    },
+    {
+      "name": "MetcalfSolutions/Satori",
+      "url": "https://github.com/MetcalfSolutions/Satori",
+      "description": "",
+      "repo": "MetcalfSolutions/Satori"
+    },
+    {
+      "name": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "description": "",
+      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering"
+    },
+    {
+      "name": "robzolkos/skill-rails-upgrade",
+      "url": "https://github.com/robzolkos/skill-rails-upgrade",
+      "description": "",
+      "repo": "robzolkos/skill-rails-upgrade"
+    },
+    {
+      "name": "sanjay3290/ai-skills",
+      "url": "https://github.com/sanjay3290/ai-skills",
+      "description": "",
+      "repo": "sanjay3290/ai-skills"
+    },
+    {
+      "name": "scarletkc/vexor",
+      "url": "https://github.com/scarletkc/vexor",
+      "description": "",
+      "repo": "scarletkc/vexor"
+    },
+    {
+      "name": "sstklen/infinite-gratitude",
+      "url": "https://github.com/sstklen/infinite-gratitude",
+      "description": "",
+      "repo": "sstklen/infinite-gratitude"
+    },
+    {
+      "name": "wrsmith108/linear-claude-skill",
+      "url": "https://github.com/wrsmith108/linear-claude-skill",
+      "description": "",
+      "repo": "wrsmith108/linear-claude-skill"
+    },
+    {
+      "name": "wrsmith108/varlock-claude-skill",
+      "url": "https://github.com/wrsmith108/varlock-claude-skill",
+      "description": "",
+      "repo": "wrsmith108/varlock-claude-skill"
+    },
+    {
+      "name": "zarazhangrui/frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "description": "",
+      "repo": "zarazhangrui/frontend-slides"
+    },
+    {
+      "name": "zxkane/aws-skills",
+      "url": "https://github.com/zxkane/aws-skills",
+      "description": "",
+      "repo": "zxkane/aws-skills"
+    },
+    {
+      "name": "UrRhb/agentflow",
+      "url": "https://github.com/UrRhb/agentflow",
+      "description": "",
+      "repo": "UrRhb/agentflow"
+    },
+    {
+      "name": "AgentPhone-AI/skills",
+      "url": "https://github.com/AgentPhone-AI/skills",
+      "description": "",
+      "repo": "AgentPhone-AI/skills"
+    },
+    {
+      "name": "uxuiprinciples/agent-skills",
+      "url": "https://github.com/uxuiprinciples/agent-skills",
+      "description": "",
+      "repo": "uxuiprinciples/agent-skills"
+    },
+    {
+      "name": "voidborne-d/humanize-chinese",
+      "url": "https://github.com/voidborne-d/humanize-chinese",
+      "description": "",
+      "repo": "voidborne-d/humanize-chinese"
+    },
+    {
+      "name": "LambdaTest/agent-skills",
+      "url": "https://github.com/LambdaTest/agent-skills",
+      "description": "",
+      "repo": "LambdaTest/agent-skills"
+    },
+    {
+      "name": "f/awesome-chatgpt-prompts",
+      "url": "https://github.com/f/awesome-chatgpt-prompts",
+      "description": "",
+      "repo": "f/awesome-chatgpt-prompts"
+    },
+    {
+      "name": "leonardomso/33-js-concepts",
+      "url": "https://github.com/leonardomso/33-js-concepts",
+      "description": "",
+      "repo": "leonardomso/33-js-concepts"
+    },
+    {
+      "name": "agent-cards/skill",
+      "url": "https://github.com/agent-cards/skill",
+      "description": "",
+      "repo": "agent-cards/skill"
+    },
+    {
+      "name": "@Copilot",
+      "url": "https://github.com/apps/copilot-swe-agent",
+      "description": "[@8hrsk](https://github.com/8hrsk)",
+      "repo": "apps/copilot-swe-agent"
+    }
+  ]
+}

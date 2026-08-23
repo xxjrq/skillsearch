@@ -1,0 +1,134 @@
+[
+  {
+    "id": "anthropics-skills",
+    "name": "Anthropic Official Skills",
+    "url": "https://github.com/anthropics/skills",
+    "kind": "official-repo",
+    "enabled": true,
+    "description_zh": "Anthropic 官方 Skill 仓库，包含 Claude 官方支持的所有技能定义",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "最高优先级数据源，官方权威"
+  },
+  {
+    "id": "composio-awesome-claude-skills",
+    "name": "Composio Awesome Claude Skills",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "kind": "awesome-index",
+    "enabled": true,
+    "description_zh": "高热度 Claude Skill 导航索引，汇总社区优质技能",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "Awesome 列表，需回溯原始仓库"
+  },
+  {
+    "id": "anbeime-skill",
+    "name": "暗贝美中文技能商店",
+    "url": "https://github.com/anbeime/skill",
+    "kind": "marketplace",
+    "enabled": true,
+    "description_zh": "中文优先的 Agent Skill 商店，包含大量中文技能定义",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "中文内容源"
+  },
+  {
+    "id": "minimax-ai-skills",
+    "name": "MiniMax AI Skills",
+    "url": "https://github.com/MiniMax-AI/skills",
+    "kind": "official-repo",
+    "enabled": true,
+    "description_zh": "MiniMax 官方 Skill 仓库",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "国内厂商官方源"
+  },
+  {
+    "id": "huggingface-skills",
+    "name": "HuggingFace Skills",
+    "url": "https://github.com/huggingface/skills",
+    "kind": "official-repo",
+    "enabled": true,
+    "description_zh": "HuggingFace 官方 Skill 仓库",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "AI 平台官方源"
+  },
+  {
+    "id": "agent-skills-context-engineering",
+    "name": "Agent Skills for Context Engineering",
+    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "kind": "author-repo",
+    "enabled": true,
+    "description_zh": "Agent Skills 上下文工程专题仓库",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "专题技能集"
+  },
+  {
+    "id": "skills-sh",
+    "name": "skills.sh",
+    "url": "https://skills.sh",
+    "kind": "competitor",
+    "enabled": true,
+    "description_zh": "Skill 发现与导航站，竞品参考",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "竞品/发现源，用于参考分类和发现新 Skill"
+  },
+  {
+    "id": "agentskills-io",
+    "name": "agentskills.io",
+    "url": "https://agentskills.io",
+    "kind": "competitor",
+    "enabled": true,
+    "description_zh": "Agent Skills 导航与发现平台",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "竞品/发现源"
+  },
+  {
+    "id": "skillhub-club",
+    "name": "SkillHub Club",
+    "url": "https://skillhub.club",
+    "kind": "competitor",
+    "enabled": true,
+    "description_zh": "Skill 社区导航站",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "竞品/发现源"
+  },
+  {
+    "id": "skillsmp-com",
+    "name": "SkillsMP",
+    "url": "https://skillsmp.com",
+    "kind": "competitor",
+    "enabled": true,
+    "description_zh": "Skill 市场与发现平台",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "竞品/发现源"
+  },
+  {
+    "id": "xiaolai-antigravity-awesome-skills",
+    "name": "Antigravity Awesome Skills",
+    "url": "https://github.com/xiaolai/antigravity-awesome-skills",
+    "kind": "awesome-index",
+    "enabled": true,
+    "description_zh": "李笑来 Awesome Skills 列表，待审批量源",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "待审批量源，需人工确认后启用"
+  },
+  {
+    "id": "github-search-discovery",
+    "name": "GitHub Search Discovery",
+    "url": "https://github.com/search",
+    "kind": "awesome-index",
+    "enabled": true,
+    "description_zh": "通过 GitHub Search API 按 topic 和文件名发现 Skill 仓库",
+    "last_collected_at": null,
+    "skill_count": 0,
+    "notes": "自动发现源，搜索 topic:agent-skill, topic:claude-skill, filename:SKILL.md"
+  }
+]

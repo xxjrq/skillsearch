@@ -1,0 +1,24 @@
+# SkillSearch
+
+> 中文优先的 Agent Skill 导航站 —— 找到可信、热门、适合你的 Agent Skill
+
+## 网站
+
+- 首页: https://xxjrq.github.io/skillsearch/
+- 全部 Skill: https://xxjrq.github.io/skillsearch/skills/
+- 分类浏览: https://xxjrq.github.io/skillsearch/categories/
+- 趋势: https://xxjrq.github.io/skillsearch/trending/
+- 提交 Skill: https://xxjrq.github.io/skillsearch/submit/
+- 关于: https://xxjrq.github.io/skillsearch/about/
+
+## 数据
+
+- 结构化数据: data/skills/
+- 分类体系: data/taxonomy/
+- 数据源: data/sources/
+- Schema: schemas/skill.schema.json
+
+## 许可证
+
+- 代码: MIT (LICENSE)
+- 内容: CC BY 4.0 (LICENSE-CONTENT)

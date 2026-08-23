@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-08-23T10:05:25.685Z",
+  "total_skills": 1676,
+  "write_applied": true,
+  "targets": {
+    "official_plus_verified_goal": 300,
+    "official_plus_verified_actual": 1330,
+    "goal_met": true
+  },
+  "verification_status": {
+    "distribution": {
+      "verified": 1261,
+      "community": 346,
+      "official": 69
+    },
+    "labels": {
+      "official": "官方",
+      "verified": "已核验",
+      "community": "社区收录",
+      "pending": "待核验",
+      "incomplete": "来源不完整",
+      "unmaintained": "长期未维护"
+    },
+    "changed_count": 1238
+  },
+  "license": {
+    "distribution": {
+      "MIT": 961,
+      "GPL-3.0": 70,
+      "Unknown": 366,
+      "Apache-2.0": 173,
+      "AGPL-3.0": 106
+    },
+    "unknown_count": 366,
+    "normalized_count": 366
+  },
+  "compatibility": {
+    "agent_counts": {
+      "universal": 1476,
+      "claude-code": 551,
+      "gemini-cli": 184,
+      "openclaw": 273,
+      "codex": 139,
+      "cursor": 150,
+      "opencode": 7
+    },
+    "no_agent_info": 0,
+    "updated_count": 727,
+    "evidence_source": "local-raw-only"
+  },
+  "integrity": {
+    "with_repository": 1676,
+    "without_repository": 0,
+    "with_stars": 1676,
+    "without_stars": 0,
+    "with_install_methods": 1676,
+    "without_install_methods": 0
+  },
+  "issues": [
+    {
+      "category": "i18n",
+      "severity": "info",
+      "count": 1606,
+      "message": "中文摘要为机器辅助翻译",
+      "samples": [
+        "github:muratcankoylan/Agent-Skills-for-Context-Engineering/SKILL.md",
+        "github:muratcankoylan/Agent-Skills-for-Context-Engineering/examples/book-sft-pipeline/SKILL.md",
+        "github:muratcankoylan/Agent-Skills-for-Context-Engineering/examples/digital-brain-skill/SKILL.md",
+        "github:muratcankoylan/Agent-Skills-for-Context-Engineering/examples/interleaved-thinking/SKILL.md",
+        "github:muratcankoylan/Agent-Skills-for-Context-Engineering/examples/interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md"
+      ]
+    },
+    {
+      "category": "license",
+      "severity": "warning",
+      "count": 366,
+      "message": "许可证未知 (Unknown)",
+      "samples": [
+        "github:anbeime/skill/skills/_template/SKILL.md",
+        "github:anbeime/skill/SKILL.md",
+        "github:anbeime/skill/projects/companion-skill/SKILL.md",
+        "github:anbeime/skill/skills/agent-team/agent-team/SKILL.md",
+        "github:anbeime/skill/skills/agentkit-multimedia-shopping/agentkit-multimedia-shopping/SKILL.md"
+      ]
+    }
+  ]
+}

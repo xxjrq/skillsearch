@@ -1,0 +1,224 @@
+{
+  "source_repo": "ComposioHQ/awesome-claude-skills",
+  "parsed_at": "2026-08-23T08:55:33.750Z",
+  "total_links": 38,
+  "repo_links": 36,
+  "links": [
+    {
+      "name": "open standard",
+      "url": "https://github.com/anthropics/skills",
+      "description": "",
+      "repo": "anthropics/skills"
+    },
+    {
+      "name": "Markdown to EPUB Converter",
+      "url": "https://github.com/smerchek/claude-epub-skill",
+      "description": "Converts markdown documents and chat summaries into professional EPUB ebook files. *By [@smerchek](https://github.com/smerchek)*",
+      "repo": "smerchek/claude-epub-skill"
+    },
+    {
+      "name": "Master Claude for Legal",
+      "url": "https://github.com/sboghossian/master-claude-for-legal",
+      "description": "Skill pack for legal teams. NDA triage, multi-party version diff, citation verifier, meeting brief, and the Friday-newsletter status synthesis pattern. Includes 10 reference docs (privilege, verification, long documents, practice areas) and 3 firm templates. Built from the public Anthropic Claude for Legal Teams webinar dataset. *By [@sboghossian](https://github.com/sboghossian)*",
+      "repo": "sboghossian/master-claude-for-legal"
+    },
+    {
+      "name": "aws-skills",
+      "url": "https://github.com/zxkane/aws-skills",
+      "description": "AWS development with CDK best practices, cost optimization MCP servers, and serverless/event-driven architecture patterns.",
+      "repo": "zxkane/aws-skills"
+    },
+    {
+      "name": "building-blog",
+      "url": "https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill",
+      "description": "Adds an SEO-first, i18n-ready blog to a Next.js + Sanity site via a 40-question intake, a one-page plan, and a 20-section spec. Includes a generator for AI hero images via Gemini 3 Pro Image (Nano Banana Pro). *By [@BuildShipGrowRepeat](https://github.com/BuildShipGrowRepeat)*",
+      "repo": "BuildShipGrowRepeat/nextjs-sanity-blog-skill"
+    },
+    {
+      "name": "Claude Code Terminal Title",
+      "url": "https://github.com/bluzername/claude-code-terminal-title",
+      "description": "Gives each Claud-Code terminal window a dynamic title that describes the work being done so you don't lose track of what window is doing what.",
+      "repo": "bluzername/claude-code-terminal-title"
+    },
+    {
+      "name": "D3.js Visualization",
+      "url": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+      "description": "Teaches Claude to produce D3 charts and interactive data visualizations. *By [@chrisvoncsefalvay](https://github.com/chrisvoncsefalvay)*",
+      "repo": "chrisvoncsefalvay/claude-d3js-skill"
+    },
+    {
+      "name": "FFUF Web Fuzzing",
+      "url": "https://github.com/jthack/ffuf_claude_skill",
+      "description": "Integrates the ffuf web fuzzer so Claude can run fuzzing tasks and analyze results for vulnerabilities. *By [@jthack](https://github.com/jthack)*",
+      "repo": "jthack/ffuf_claude_skill"
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+      "description": "Guides completion of development work by presenting clear options and handling chosen workflow.",
+      "repo": "obra/superpowers"
+    },
+    {
+      "name": "Full-Page Screenshot",
+      "url": "https://github.com/LewisLiu007/full-page-screenshot",
+      "description": "Captures full-page screenshots of web pages via Chrome DevTools Protocol with zero dependencies. *By [@LewisLiu007](https://github.com/LewisLiu007)*",
+      "repo": "LewisLiu007/full-page-screenshot"
+    },
+    {
+      "name": "great_cto",
+      "url": "https://github.com/avelikiy/great_cto",
+      "description": "Claude Code plugin: 7 specialised subagents (tech-lead, senior-dev, qa-engineer, security-officer, devops, l3-support, project-auditor) orchestrating a full SDLC pipeline — architecture, TDD, 12-angle code review, QA, security audit, deploy. 11 project archetypes auto-detected, 13 compliance frameworks (GDPR/PCI-DSS/HIPAA/SOC2/ISO 27001), self-improving knowledge layer that learns from every incident. *By [@avelikiy](https://github.com/avelikiy)*",
+      "repo": "avelikiy/great_cto"
+    },
+    {
+      "name": "iOS Simulator",
+      "url": "https://github.com/conorluddy/ios-simulator-skill",
+      "description": "Enables Claude to interact with iOS Simulator for testing and debugging iOS applications. *By [@conorluddy](https://github.com/conorluddy)*",
+      "repo": "conorluddy/ios-simulator-skill"
+    },
+    {
+      "name": "jules",
+      "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/jules",
+      "description": "Delegate coding tasks to Google Jules AI agent for async bug fixes, documentation, tests, and feature implementation on GitHub repos. *By [@sanjay3290](https://github.com/sanjay3290)*",
+      "repo": "sanjay3290/ai-skills"
+    },
+    {
+      "name": "lean-ctx",
+      "url": "https://github.com/yvgude/lean-ctx",
+      "description": "MCP server and context runtime for AI coding agents: session caching, AST-aware compression, and 90+ shell patterns to reduce token usage. Supports Claude Code, Cursor, Copilot, and other integrations. Install the Claude Code skill with `lean-ctx init --agent claude-code`; docs at [leanctx.com](https://leanctx.com). *By [@yvgude](https://github.com/yvgude)*",
+      "repo": "yvgude/lean-ctx"
+    },
+    {
+      "name": "move-code-quality-skill",
+      "url": "https://github.com/1NickPappas/move-code-quality-skill",
+      "description": "Analyzes Move language packages against the official Move Book Code Quality Checklist for Move 2024 Edition compliance and best practices.",
+      "repo": "1NickPappas/move-code-quality-skill"
+    },
+    {
+      "name": "OpenWeb",
+      "url": "https://github.com/openweb-org/openweb",
+      "description": "Agent-native way to access any website. Calls the same APIs the website calls (JSON in, JSON out) with auth (cookies, JWT, CSRF, signing) auto-resolved per request. 90+ sites built in. *By [@openweb-org](https://github.com/openweb-org)*",
+      "repo": "openweb-org/openweb"
+    },
+    {
+      "name": "overkill",
+      "url": "https://github.com/santiago-vargas-de-kruijf/claude-overkill",
+      "description": "Surfaces advanced, maximalist alternatives to whatever solution is being discussed — advanced data structures, distributed-systems algorithms, niche frameworks, design patterns, and frontier tooling — each ranked on a calibrated complexity scale with learning links and the scenario in which the path pays off. *By [@santiago-vargas-de-kruijf](https://github.com/santiago-vargas-de-kruijf)*",
+      "repo": "santiago-vargas-de-kruijf/claude-overkill"
+    },
+    {
+      "name": "Playwright Browser Automation",
+      "url": "https://github.com/lackeyjb/playwright-skill",
+      "description": "Model-invoked Playwright automation for testing and validating web applications. *By [@lackeyjb](https://github.com/lackeyjb)*",
+      "repo": "lackeyjb/playwright-skill"
+    },
+    {
+      "name": "prompt-engineering",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/customaize-agent/skills/prompt-engineering",
+      "description": "Teaches well-known prompt engineering techniques and patterns, including Anthropic best practices and agent persuasion principles.",
+      "repo": "NeoLabHQ/context-engineering-kit"
+    },
+    {
+      "name": "pypict-claude-skill",
+      "url": "https://github.com/omkamal/pypict-claude-skill",
+      "description": "Design comprehensive test cases using PICT (Pairwise Independent Combinatorial Testing) for requirements or code, generating optimized test suites with pairwise coverage.",
+      "repo": "omkamal/pypict-claude-skill"
+    },
+    {
+      "name": "reddit-fetch",
+      "url": "https://github.com/ykdojo/claude-code-tips/tree/main/skills/reddit-fetch",
+      "description": "Fetches Reddit content via Gemini CLI when WebFetch is blocked or returns 403 errors.",
+      "repo": "ykdojo/claude-code-tips"
+    },
+    {
+      "name": "Skill Seekers",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "description": "Automatically converts any documentation website into a Claude AI skill in minutes. *By [@yusufkaraaslan](https://github.com/yusufkaraaslan)*",
+      "repo": "yusufkaraaslan/Skill_Seekers"
+    },
+    {
+      "name": "CSV Data Summarizer",
+      "url": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+      "description": "Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts. *By [@coffeefuelbump](https://github.com/coffeefuelbump)*",
+      "repo": "coffeefuelbump/csv-data-summarizer-claude-skill"
+    },
+    {
+      "name": "recursive-research",
+      "url": "https://github.com/Anjos2/recursive-research",
+      "description": "Recursive research up to PhD level across any domain (science, tech, business, arts, humanities) with source tiering, WDM + Munger inversion for autonomous decisions, and disk checkpointing to survive context compaction. *By [@Anjos2](https://github.com/Anjos2)*",
+      "repo": "Anjos2/recursive-research"
+    },
+    {
+      "name": "Brand Build Skills",
+      "url": "https://github.com/rampstackco/claude-skills",
+      "description": "59-skill library covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Stack-agnostic with an Ahrefs MCP-powered SEO audit suite. Includes a meta-skill for writing your own. *By [@rampstackco](https://github.com/rampstackco)*",
+      "repo": "rampstackco/claude-skills"
+    },
+    {
+      "name": "article-extractor",
+      "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor",
+      "description": "Extract full article text and metadata from web pages.",
+      "repo": "michalparkola/tapestry-skills-for-claude-code"
+    },
+    {
+      "name": "family-history-research",
+      "url": "https://github.com/emaynard/claude-family-history-research-skill",
+      "description": "Provides assistance with planning family history and genealogy research projects.",
+      "repo": "emaynard/claude-family-history-research-skill"
+    },
+    {
+      "name": "NotebookLM Integration",
+      "url": "https://github.com/PleasePrompto/notebooklm-skill",
+      "description": "Lets Claude Code chat directly with NotebookLM for source-grounded answers based exclusively on uploaded documents. *By [@PleasePrompto](https://github.com/PleasePrompto)*",
+      "repo": "PleasePrompto/notebooklm-skill"
+    },
+    {
+      "name": "anydesign",
+      "url": "https://github.com/uxKero/anydesign",
+      "description": "Analyzes any image, URL, or Figma file and generates a structured `design.md` with the full design system, component inventory, and reconstruction notes — portable to v0, Lovable, Cursor or any AI builder. *By [@uxKero](https://github.com/uxKero)*",
+      "repo": "uxKero/anydesign"
+    },
+    {
+      "name": "swiftui-design-skill",
+      "url": "https://github.com/wholiver/swiftui-design-skill",
+      "description": "SwiftUI 前端设计 skill — 反 AI Slop 六条铁律、设计方向顾问、品牌资产协议、五维评审。支持 Claude Code / Cursor / Codex / OpenCode 等全部 AI agent 平台。 *By [@wholiver](https://github.com/wholiver)*",
+      "repo": "wholiver/swiftui-design-skill"
+    },
+    {
+      "name": "Pixelbin-Media-Generation",
+      "url": "https://github.com/anandpareek-hub/pixelbin-claude-skill",
+      "description": "Generate and edit images & videos with 85+ API portfolio and build visually appealing website pages",
+      "repo": "anandpareek-hub/pixelbin-claude-skill"
+    },
+    {
+      "name": "n8n-skills",
+      "url": "https://github.com/haunchen/n8n-skills",
+      "description": "Enables AI assistants to directly understand and operate n8n workflows.",
+      "repo": "haunchen/n8n-skills"
+    },
+    {
+      "name": "solo-skills",
+      "url": "https://github.com/rockscy/solo-skills",
+      "description": "7 bilingual (EN+中文) skills for solo founders and indie devs: launch tweets, customer emails, decision frameworks, postmortems. Each skill includes an explicit \"When NOT to use\" section.",
+      "repo": "rockscy/solo-skills"
+    },
+    {
+      "name": "git-pushing",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/git-pushing",
+      "description": "Automate git operations and repository interactions.",
+      "repo": "mhattingpete/claude-skills-marketplace"
+    },
+    {
+      "name": "threat-hunting-with-sigma-rules",
+      "url": "https://github.com/jthack/threat-hunting-with-sigma-rules-skill",
+      "description": "Use Sigma detection rules to hunt for threats and analyze security events.",
+      "repo": "jthack/threat-hunting-with-sigma-rules-skill"
+    },
+    {
+      "name": "ASD-AuDHD-PAI-Skills",
+      "url": "https://github.com/emory/ASD-AuDHD-PAI-Skills",
+      "description": "New collection, first skill [pda-reframing](https://github.com/emory/ASD-AuDHD-PAI-Skills/blob/main/Skills/pda-reframing/SKILL.md) can reframe requests or decisions to defeat Persistent Demand Avoidance flavors of autism spectrum disorders, or people with ADHD that struggle to Start tasks and need help aligning with a task.",
+      "repo": "emory/ASD-AuDHD-PAI-Skills"
+    }
+  ]
+}

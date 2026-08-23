@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://skillsearch.dev/schemas/skill.schema.json",
+  "title": "SkillSearch Skill",
+  "description": "SkillSearch 导航站中一条 Agent Skill 的完整数据记录",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "name",
+    "summary_zh",
+    "primary_category",
+    "secondary_categories",
+    "tags",
+    "languages",
+    "compatible_agents",
+    "source_kind",
+    "source_url",
+    "publisher",
+    "official",
+    "license",
+    "collected_at",
+    "verification_status",
+    "install_methods"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "唯一标识符",
+      "pattern": "^(github:[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+/.+|marketplace:[a-z0-9-]+/[a-zA-Z0-9_.-]+/[a-z0-9-]+)$",
+      "examples": [
+        "github:anthropics/skills/pdf-tools",
+        "marketplace:workbuddy/acme/my-skill"
+      ]
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL 友好标识",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "name": {
+      "type": "string",
+      "description": "Skill 名称",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "summary_zh": {
+      "type": "string",
+      "description": "中文一句话说明",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "summary_en": {
+      "type": ["string", "null"],
+      "description": "英文一句话说明，可为空",
+      "maxLength": 500
+    },
+    "primary_category": {
+      "type": "string",
+      "description": "一级分类 slug，必须属于 20 个一级分类之一",
+      "enum": [
+        "programming",
+        "languages-frameworks",
+        "testing-quality",
+        "devops-cloud",
+        "ai-models-agents",
+        "data-engineering",
+        "security-privacy",
+        "research-knowledge",
+        "documents-office",
+        "product-project",
+        "design-ux",
+        "media-av",
+        "writing-content",
+        "marketing-growth",
+        "business-sales",
+        "finance-legal",
+        "automation-connectors",
+        "education-learning",
+        "personal-productivity",
+        "industry-professional"
+      ]
+    },
+    "secondary_categories": {
+      "type": "array",
+      "description": "二级分类 slug 列表，至少 1 个",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "tags": {
+      "type": "array",
+      "description": "任务标签，至少 2 个",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "languages": {
+      "type": "array",
+      "description": "Skill 内容语言",
+      "items": {
+        "type": "string",
+        "enum": ["zh", "en"]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "compatible_agents": {
+      "type": "array",
+      "description": "兼容的 Agent 平台",
+      "items": {
+        "type": "string",
+        "enum": [
+          "codex",
+          "claude-code",
+          "cursor",
+          "gemini-cli",
+          "opencode",
+          "openclaw",
+          "workbuddy",
+          "universal"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "source_kind": {
+      "type": "string",
+      "description": "来源类型",
+      "enum": [
+        "official-repo",
+        "author-repo",
+        "awesome-index",
+        "marketplace",
+        "manual-submission"
+      ]
+    },
+    "source_url": {
+      "type": "string",
+      "description": "来源地址",
+      "format": "uri",
+      "minLength": 1
+    },
+    "repository_url": {
+      "type": ["string", "null"],
+      "description": "GitHub 仓库地址",
+      "format": "uri"
+    },
+    "skill_path": {
+      "type": ["string", "null"],
+      "description": "仓库内路径"
+    },
+    "publisher": {
+      "type": "string",
+      "description": "发布者/作者",
+      "minLength": 1
+    },
+    "official": {
+      "type": "boolean",
+      "description": "是否官方发布"
+    },
+    "license": {
+      "type": "string",
+      "description": "SPDX 许可证标识或 Unknown",
+      "minLength": 1
+    },
+    "github_stars": {
+      "type": ["integer", "null"],
+      "description": "GitHub Star 数，未知用 null 不用 0",
+      "minimum": 0
+    },
+    "github_forks": {
+      "type": ["integer", "null"],
+      "description": "GitHub Fork 数，未知用 null 不用 0",
+      "minimum": 0
+    },
+    "github_updated_at": {
+      "type": ["string", "null"],
+      "description": "GitHub 仓库最近更新时间 (ISO 日期)",
+      "format": "date-time"
+    },
+    "collected_at": {
+      "type": "string",
+      "description": "数据采集时间 (ISO 日期)",
+      "format": "date-time"
+    },
+    "verification_status": {
+      "type": "string",
+      "description": "核验状态",
+      "enum": [
+        "official",
+        "verified",
+        "community",
+        "pending",
+        "incomplete",
+        "unmaintained"
+      ]
+    },
+    "install_methods": {
+      "type": "array",
+      "description": "安装方式",
+      "items": {
+        "type": "string",
+        "enum": ["npm", "pip", "git-clone", "manual", "marketplace", "docker"]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "risk_notes": {
+      "type": ["string", "null"],
+      "description": "风险提示"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-08-23T17:31:01.709286",
+  "collection_period": "2026-08-23",
+  "sources": [
+    {
+      "source_id": "agent-skills-context-engineering",
+      "skill_count": 23,
+      "file": "data/sources/raw/agent-skills-context-engineering.json"
+    },
+    {
+      "source_id": "anbeime-skill",
+      "skill_count": 77,
+      "file": "data/sources/raw/anbeime-skill.json"
+    },
+    {
+      "source_id": "anthropics-skills",
+      "skill_count": 20,
+      "file": "data/sources/raw/anthropics-skills.json"
+    },
+    {
+      "source_id": "batch-collection",
+      "skill_count": 274,
+      "file": "data/sources/raw/batch-collection.json"
+    },
+    {
+      "source_id": "composio-awesome-claude-skills",
+      "skill_count": 110,
+      "file": "data/sources/raw/composio-awesome-claude-skills.json"
+    },
+    {
+      "source_id": "github-search-discovery",
+      "skill_count": 1505,
+      "file": "data/sources/raw/github-search-discovery.json"
+    },
+    {
+      "source_id": "huggingface-skills",
+      "skill_count": 26,
+      "file": "data/sources/raw/huggingface-skills.json"
+    },
+    {
+      "source_id": "minimax-ai-skills",
+      "skill_count": 23,
+      "file": "data/sources/raw/minimax-ai-skills.json"
+    },
+    {
+      "source_id": "xiaolai-antigravity-awesome-skills",
+      "skill_count": 462,
+      "file": "data/sources/raw/xiaolai-antigravity-awesome-skills.json"
+    }
+  ],
+  "total_raw_records": 2520,
+  "normalize_stats": {
+    "total": 2520,
+    "by_category": {
+      "coding": 1238,
+      "ai-ml": 161,
+      "productivity": 195,
+      "analysis": 151,
+      "automation": 113,
+      "writing": 126,
+      "design": 125,
+      "security": 60,
+      "other": 125,
+      "image": 59,
+      "video": 167
+    },
+    "by_confidence": {
+      "high": 957,
+      "medium": 1272,
+      "low": 291
+    },
+    "needs_review": 291,
+    "machine_translated": 2441
+  },
+  "dedupe_stats": {
+    "input": 2520,
+    "after_level1": 1945,
+    "after_level2": 1682,
+    "after_level3": 1677,
+    "total_removed": 843,
+    "dedup_rate": "33.5%",
+    "multi_source": 96
+  },
+  "errors": [
+    {
+      "source": "xiaolai-antigravity-awesome-skills",
+      "repo": "milkomida77/guardian-agent-prompts",
+      "error": "gh api repos/milkomida77/guardian-agent-prompts failed: Command failed: gh api \"repos/milkomida77/guardian-agent-prompts\" --jq '.'\ngh: Not Found (HTTP 404)\n",
+      "at": "2026-08-23T09:18:40.184Z"
+    },
+    {
+      "source": "xiaolai-antigravity-awesome-skills",
+      "repo": "Elkidogz/technical-change-skill",
+      "error": "gh api repos/Elkidogz/technical-change-skill failed: Command failed: gh api \"repos/Elkidogz/technical-change-skill\" --jq '.'\ngh: Not Found (HTTP 404)\n",
+      "at": "2026-08-23T09:18:42.136Z"
+    }
+  ],
+  "error_count": 2,
+  "summary": {
+    "total_sources": 9,
+    "total_raw_skills": 2520,
+    "after_normalize": 2520,
+    "after_dedupe": 1677,
+    "dedup_rate": "33.5%",
+    "categories": {
+      "coding": 1238,
+      "ai-ml": 161,
+      "productivity": 195,
+      "analysis": 151,
+      "automation": 113,
+      "writing": 126,
+      "design": 125,
+      "security": 60,
+      "other": 125,
+      "image": 59,
+      "video": 167
+    },
+    "needs_review": 291
+  }
+}

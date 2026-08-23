@@ -1,0 +1,48 @@
+name: 提交新 Skill
+description: 推荐一个未被收录的 Agent Skill
+title: "[Skill 提交] "
+labels: ["new-skill"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Skill 名称
+      placeholder: 例如：web-search
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: 来源地址
+      placeholder: GitHub 仓库地址或 Skill 页面地址
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 一句话说明
+      placeholder: 这个 Skill 能做什么？
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agents
+    attributes:
+      label: 兼容的 Agent 平台
+      options:
+        - label: Codex
+        - label: Claude Code
+        - label: Cursor
+        - label: Gemini CLI
+        - label: OpenCode
+        - label: OpenClaw
+        - label: WorkBuddy
+        - label: 通用
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充说明
+      placeholder: 其他需要说明的信息（可选）

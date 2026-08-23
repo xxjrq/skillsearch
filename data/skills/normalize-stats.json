@@ -1,0 +1,23 @@
+{
+  "total": 2520,
+  "by_category": {
+    "coding": 1238,
+    "ai-ml": 161,
+    "productivity": 195,
+    "analysis": 151,
+    "automation": 113,
+    "writing": 126,
+    "design": 125,
+    "security": 60,
+    "other": 125,
+    "image": 59,
+    "video": 167
+  },
+  "by_confidence": {
+    "high": 957,
+    "medium": 1272,
+    "low": 291
+  },
+  "needs_review": 291,
+  "machine_translated": 2441
+}

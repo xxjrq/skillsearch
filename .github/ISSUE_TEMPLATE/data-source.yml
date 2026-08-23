@@ -1,0 +1,28 @@
+name: 数据源申请
+description: 推荐一个未被收录的 Skill 数据源
+title: "[数据源] "
+labels: ["data-source"]
+body:
+  - type: input
+    id: source_name
+    attributes:
+      label: 数据源名称
+      placeholder: 例如：某某 Skill 仓库
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: 数据源地址
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 覆盖范围说明
+      placeholder: 这个数据源大约包含多少个 Skill？覆盖哪些领域？
+    validations:
+      required: true

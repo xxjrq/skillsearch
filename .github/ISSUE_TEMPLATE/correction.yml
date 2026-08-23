@@ -1,0 +1,28 @@
+name: 纠错
+description: 报告 Skill 信息错误
+title: "[纠错] "
+labels: ["correction"]
+body:
+  - type: input
+    id: skill_name
+    attributes:
+      label: Skill 名称
+      placeholder: 出错的 Skill 名称
+    validations:
+      required: true
+
+  - type: textarea
+    id: error_description
+    attributes:
+      label: 错误描述
+      placeholder: 哪里错了？正确的信息是什么？
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: 正确信息来源
+      placeholder: 证明正确信息的链接
+    validations:
+      required: true
