@@ -31,4 +31,4 @@ jobs:
           NEXT_PUBLIC_SITE_URL: https://xxjrq.github.io/skillsearch
 
       - name: Check dist
-        run: node scripts/validate/check-dist.mjs
+        run: npx tsx scripts/validate/check-dist.ts
